@@ -1,0 +1,54 @@
+# Inhoudsopgave
+* [Courses](#Courses)
+  * [DataCamp](#DataCamp) 
+  * [Jupyter Notebooks](#Jupyter)
+* [Domain Knowledgde](#Domain)
+* [Predictive Models](#Predictive)
+  * [Sub-heading](#Subheading)
+* [Data preperation](#Dataprep)
+* [Data collection](#Datacol)
+* [Evaluation](#Evaluation)
+* [Diagnostics of the learning proces](#Diagnostics)
+* [Communication](#Communication)
+  *[Presentations](#Presentations)
+  *[Summaries](#Summaries)
+  *[Paper](#Paper)
+  *[Mails](#Mails)
+*[Other](#Other)
+
+# <a name="Courses"></a> Courses
+
+## <a name="DataCamp"></a> DataCamp
+
+
+## <a name="Jupyter"></a> Jupyter Notebooks
+
+# <a name="Domain"></a> Domain Knowledge
+
+# <a name="Predictive"></a> Predictive Models
+
+## <a name="Subheading"></a> Sub-heading
+
+# <a name="Dataprep"></a> Data preperation
+
+# <a name="Datacol"></a> Data collection
+
+# <a name="Evaluation"></a> Evaluation
+
+# <a name="Diagnostics"></a> Diagnostics of the learning proces
+
+# <a name="Communication"></a> Communication
+
+## <a name="Presentations"></a> Presentations
+
+## <a name="Summaries"></a> Summaries
+
+## <a name="Paper"></a> Paper
+
+## <a name="Mails"></a> Mails
+
+# <a name="Other"></a> Other
+
+
+
+
