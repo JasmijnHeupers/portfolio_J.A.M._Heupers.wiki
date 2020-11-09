@@ -7,7 +7,7 @@
 * [Domain Knowledgde](#Domain)
 * [Data preprocessing](#Preprocessing)
 * [Communication](#Communication)
-   * [Presentations](#Presentations
+   * [Presentations](#Presentations)
 * [Other](#Other)
 
 # <a name="Courses"></a> Courses
