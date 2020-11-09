@@ -3,6 +3,7 @@
   * [DataCamp](#DataCamp) 
   * [Jupyter Notebooks](#Jupyter)
 * [Research Project](#Research)
+  * [Planning](#Planning)
 * [Predictive Analytics](#Predictive)
 * [Domain Knowledgde](#Domain)
 * [Data preprocessing](#Preprocessing)
@@ -25,6 +26,8 @@
 Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behorende bij de colleges gemaakt.
 
 # <a name="Research"></a> Research Project
+
+## <a name="Planning"></a> Planning
 
 # <a name="Predictive"></a> Predictive Analytics
 
