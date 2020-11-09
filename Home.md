@@ -22,6 +22,8 @@
 
 ## <a name="Jupyter"></a> Jupyter Notebooks
 
+Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behorende bij de colleges gemaakt.
+
 # <a name="Research"></a> Research Project
 
 # <a name="Predictive"></a> Predictive Analytics
@@ -33,6 +35,9 @@
 # <a name="Communication"></a> Communication
 
 ## <a name="Presentations"></a> Presentations
+
+In week 2 heb ik samen met Donna de wekelijkse presentatie gegeven.
+In week 8 heb ik alleen de wekelijkse presentatie gegeven.
 
 # <a name="Evaluation"></a> Evaluation
 
