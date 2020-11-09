@@ -29,6 +29,9 @@ Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behoren
 
 ## <a name="Planning"></a> Planning
 
+Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt voor het gehele project. 
+ 
+
 # <a name="Predictive"></a> Predictive Analytics
 
 # <a name="Domain"></a> Domain Knowledge
