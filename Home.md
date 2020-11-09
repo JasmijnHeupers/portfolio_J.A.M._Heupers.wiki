@@ -2,18 +2,12 @@
 * [Courses](#Courses)
   * [DataCamp](#DataCamp) 
   * [Jupyter Notebooks](#Jupyter)
-* [Domain Knowledgde](#Domain)
+* [Research Project](#Research)
 * [Predictive Analytics](#Predictive)
-* [Data visualization](#Datavis)
-* [Data preperation](#Dataprep)
-* [Data collection](#Datacol)
-* [Evaluation](#Evaluation)
-* [Diagnostics of the learning proces](#Diagnostics)
+* [Domain Knowledgde](#Domain)
+* [Data preprocessing](#Preprocessing)
 * [Communication](#Communication)
-   * [Presentations](#Presentations)
-   * [Summaries](#Summaries)
-   * [Paper](#Paper)
-   * [Mails](#Mails)
+   * [Presentations](#Presentations
 * [Other](#Other)
 
 # <a name="Courses"></a> Courses
@@ -27,28 +21,17 @@
 
 ## <a name="Jupyter"></a> Jupyter Notebooks
 
-# <a name="Domain"></a> Domain Knowledge
+# <a name="Research"></a> Research Project
 
 # <a name="Predictive"></a> Predictive Analytics
 
-# <a name="Datavis"></a> Data Visualization
-# <a name="Dataprep"></a> Data preperation
+# <a name="Domain"></a> Domain Knowledge
 
-# <a name="Datacol"></a> Data collection
-
-# <a name="Evaluation"></a> Evaluation
-
-# <a name="Diagnostics"></a> Diagnostics of the learning proces
+# <a name="Preprocessing"></a> Data Preprocessing
 
 # <a name="Communication"></a> Communication
 
 ## <a name="Presentations"></a> Presentations
-
-## <a name="Summaries"></a> Summaries
-
-## <a name="Paper"></a> Paper
-
-## <a name="Mails"></a> Mails
 
 # <a name="Other"></a> Other
 
