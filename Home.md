@@ -4,7 +4,7 @@
   * [Jupyter Notebooks](#Jupyter)
 * [Domain Knowledgde](#Domain)
 * [Predictive Models](#Predictive)
-  * [Sub-heading](#Subheading)
+* [Data visualization] (#Datavis)
 * [Data preperation](#Dataprep)
 * [Data collection](#Datacol)
 * [Evaluation](#Evaluation)
@@ -31,8 +31,7 @@
 
 # <a name="Predictive"></a> Predictive Models
 
-## <a name="Subheading"></a> Sub-heading
-
+# <a name="Datavis"></a> Data Visualization
 # <a name="Dataprep"></a> Data preperation
 
 # <a name="Datacol"></a> Data collection
