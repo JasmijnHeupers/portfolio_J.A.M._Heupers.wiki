@@ -43,12 +43,16 @@ Voor het literatuuronderzoek heb ik de volgende nuttige artikelen gevonden:
 
 Schouderprobleem detectie met behulp van de Kinect 
 https://docplayer.nl/124928258-Schouderprobleem-detectie-met-behulp-van-de-kinect.html
+
 Measurement of three dimensional shoulder movement patterns with an electromagnetic tracking device in patients with a frozen shoulder
 https://ard.bmj.com/content/61/2/115
+
 3D Analysis of Upper Limbs Motion during Rehabilitation Exercises Using the KinectTM Sensor:  Development, Laboratory Validation and Clinical Application
 https://www.mdpi.com/1424-8220/18/7/2216/htm
+
 Classification of Walking Patterns in Parkinson’s Disease Patients Based on Inertial Sensor Data
 https://www.researchgate.net/profile/Mirjana_Popovic/publication/224197918_Classification_of_walking_patterns_in_Parkinson%27s_disease_patients_based_on_inertial_sensor_data/links/5770eac808ae842225abfa20/Classification-of-walking-patterns-in-Parkinsons-disease-patients-based-on-inertial-sensor-data.pdf
+
 Classification of K-Pop Dance Movements Based on Skeleton Information Obtained by a Kinect Sensor
 https://www.mdpi.com/1424-8220/17/6/1261/htm
 
