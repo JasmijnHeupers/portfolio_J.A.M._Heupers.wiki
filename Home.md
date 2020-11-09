@@ -3,6 +3,7 @@
   * [DataCamp](#DataCamp) 
   * [Jupyter Notebooks](#Jupyter)
 * [Research Project](#Research)
+  * [Task Definition](#Task)
   * [Planning](#Planning)
 * [Predictive Analytics](#Predictive)
 * [Domain Knowledgde](#Domain)
@@ -27,6 +28,12 @@
 Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behorende bij de colleges gemaakt.
 
 # <a name="Research"></a> Research Project
+
+## <a name="Task"></a> Task Definition
+
+Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
+
+In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven.
 
 ## <a name="Planning"></a> Planning
 
