@@ -3,7 +3,7 @@
   * [DataCamp](#DataCamp) 
   * [Jupyter Notebooks](#Jupyter)
 * [Domain Knowledgde](#Domain)
-* [Predictive Models](#Predictive)
+* [Predictive Analytics](#Predictive)
 * [Data visualization](#Datavis)
 * [Data preperation](#Dataprep)
 * [Data collection](#Datacol)
@@ -29,7 +29,7 @@
 
 # <a name="Domain"></a> Domain Knowledge
 
-# <a name="Predictive"></a> Predictive Models
+# <a name="Predictive"></a> Predictive Analytics
 
 # <a name="Datavis"></a> Data Visualization
 # <a name="Dataprep"></a> Data preperation
