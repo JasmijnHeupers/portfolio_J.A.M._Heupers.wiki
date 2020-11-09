@@ -46,7 +46,7 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 ## <a name="Presentations"></a> Presentations
 
 In week 2 heb ik samen met Donna de wekelijkse presentatie gegeven.
-In week 8 heb ik alleen de wekelijkse presentatie gegeven.
+In week 8 heb ik alleen de wekelijkse presentatie gegeven. Voor deze presentaties geldt dat ik zelf de powerpoints heb gemaakt.
 
 # <a name="Evaluation"></a> Evaluation
 
