@@ -56,7 +56,8 @@ https://www.researchgate.net/profile/Mirjana_Popovic/publication/224197918_Class
 Classification of K-Pop Dance Movements Based on Skeleton Information Obtained by a Kinect Sensor
 https://www.mdpi.com/1424-8220/17/6/1261/htm
 
-
+Clinical Examination of the Rotator Cuff
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826176/
 
 # <a name="Preprocessing"></a> Data Preprocessing
 
