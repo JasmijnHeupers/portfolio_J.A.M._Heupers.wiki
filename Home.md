@@ -35,6 +35,9 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 
 # <a name="Predictive"></a> Predictive Analytics
 
+Voor de verschillend features heb ik onderbouwd waarom deze nuttig zou zijn voor het onderscheiden van bepaalde klassen. 
+https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5511118/Features.oefeningen.pdf
+
 # <a name="Domain"></a> Domain Knowledge
 
 ## <a name="Literature"></a> Literature
