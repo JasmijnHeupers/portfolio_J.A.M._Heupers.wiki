@@ -6,6 +6,7 @@
   * [Planning](#Planning)
 * [Predictive Analytics](#Predictive)
 * [Domain Knowledgde](#Domain)
+  * [Literature](#Literature)
 * [Data preprocessing](#Preprocessing)
 * [Communication](#Communication)
    * [Presentations](#Presentations)
@@ -35,6 +36,8 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 # <a name="Predictive"></a> Predictive Analytics
 
 # <a name="Domain"></a> Domain Knowledge
+
+## <a name="Literature"></a> Literature
 
 # <a name="Preprocessing"></a> Data Preprocessing
 
