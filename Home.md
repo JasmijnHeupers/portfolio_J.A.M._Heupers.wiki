@@ -4,7 +4,7 @@
   * [Jupyter Notebooks](#Jupyter)
 * [Domain Knowledgde](#Domain)
 * [Predictive Models](#Predictive)
-* [Data visualization] (#Datavis)
+* [Data visualization](#Datavis)
 * [Data preperation](#Dataprep)
 * [Data collection](#Datacol)
 * [Evaluation](#Evaluation)
