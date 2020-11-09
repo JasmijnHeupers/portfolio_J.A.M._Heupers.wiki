@@ -30,7 +30,7 @@ Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behoren
 ## <a name="Planning"></a> Planning
 
 Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt voor het gehele project. 
- 
+![](https://user-images.githubusercontent.com/72500306/98532235-b94eb200-2281-11eb-9242-9df67004017b.png) 
 
 # <a name="Predictive"></a> Predictive Analytics
 
