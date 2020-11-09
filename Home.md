@@ -39,7 +39,7 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 
 ## <a name="Literature"></a> Literature
 
-Voor het literatuuronderzoek heb ik de volgende nuttige artikelen gevonden:
+Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met sensordata van bewegingen en het diagnostiseren van sensordata. Ik heb de volgende nuttige artikelen gevonden:
 
 Schouderprobleem detectie met behulp van de Kinect 
 https://docplayer.nl/124928258-Schouderprobleem-detectie-met-behulp-van-de-kinect.html
