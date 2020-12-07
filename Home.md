@@ -7,6 +7,7 @@
   * [Planning](#Planning)
 * [Predictive Analytics](#Predictive)
   * [Configuring a Model](#Configmodel)
+  * [Training a Model](#Trainmodel)
   * [Evaluating a Model](#Evalmodel)
 * [Domain Knowledgde](#Domain)
   * [Literature](#Literature)
@@ -51,6 +52,8 @@ https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5511118/Feature
 
 In dit pdf-bestand is de code gezien die ik heb geschreven om een experiment uit te voeren met een aantal gekozen features. Hierbij heb ik de functies zelf geschreven.
 https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5531101/van.alles.maar.dan.beter.pdf
+
+## <a name="Trainmodel"></a> Training a Model
 
 ## <a name="Evalmodel"></a> Evaluating a Model
 
