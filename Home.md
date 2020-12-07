@@ -9,6 +9,7 @@
   * [Configuring a Model](#Configmodel)
   * [Training a Model](#Trainmodel)
   * [Evaluating a Model](#Evalmodel)
+  * [Visualizing the outcome of a model](#Vismodel)
 * [Domain Knowledgde](#Domain)
   * [Literature](#Literature)
 * [Data preprocessing](#Preprocessing)
@@ -62,6 +63,10 @@ Bij het trainen van het AdaBoost model heb ik de hyperparameters "learning rate"
 ## <a name="Evalmodel"></a> Evaluating a Model
 
 Ik heb de code geschreven voor het toepassen van de ensemble methode AdaBoost.
+
+## <a name="Vismodel"></a> Visualizing the outcome of a model
+
+Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking de data heb geplot.
 
 # <a name="Domain"></a> Domain Knowledge
 
