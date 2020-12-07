@@ -63,6 +63,7 @@ Bij het trainen van het AdaBoost model heb ik de hyperparameters "learning rate"
 ## <a name="Evalmodel"></a> Evaluating a Model
 
 Ik heb de code geschreven voor het toepassen van de ensemble methode AdaBoost.
+https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5653294/EL.polsafstand.pdf
 
 ## <a name="Vismodel"></a> Visualizing the outcome of a model
 
