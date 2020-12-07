@@ -6,6 +6,8 @@
   * [Task Definition](#Task)
   * [Planning](#Planning)
 * [Predictive Analytics](#Predictive)
+  * [Configuring a Model](#Configmodel)
+  * [Evaluating a Model](#Evalmodel)
 * [Domain Knowledgde](#Domain)
   * [Literature](#Literature)
 * [Data preprocessing](#Preprocessing)
@@ -42,11 +44,18 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 
 # <a name="Predictive"></a> Predictive Analytics
 
+## <a name="Configmodel"></a> Configuring a Model
+
 Voor de verschillend features heb ik onderbouwd waarom deze nuttig zou zijn voor het onderscheiden van bepaalde klassen. 
 https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5511118/Features.oefeningen.pdf
 
 In dit pdf-bestand is de code gezien die ik heb geschreven om een experiment uit te voeren met een aantal gekozen features. Hierbij heb ik de functies zelf geschreven.
 https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5531101/van.alles.maar.dan.beter.pdf
+
+## <a name="Evalmodel"></a> Evaluating a Model
+
+Ik heb de code geschreven voor het toepassen van de ensemble methode AdaBoost.
+
 # <a name="Domain"></a> Domain Knowledge
 
 ## <a name="Literature"></a> Literature
