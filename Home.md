@@ -78,7 +78,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826176/
 ## <a name="Presentations"></a> Presentations
 
 In week 2 heb ik samen met Donna de wekelijkse presentatie gegeven.
-In week 8 heb ik alleen de wekelijkse presentatie gegeven. Voor deze presentaties geldt dat ik zelf de powerpoints heb gemaakt.
+In week 8 en week 14 heb ik alleen de wekelijkse presentatie gegeven. Voor deze presentaties geldt dat ik zelf de powerpoints heb gemaakt.
 
 # <a name="Evaluation"></a> Evaluation
 
