@@ -14,7 +14,8 @@
   * [Literature](#Literature)
 * [Data preprocessing](#Preprocessing)
 * [Communication](#Communication)
-   * [Presentations](#Presentations)
+  * [Presentations](#Presentations)
+  * [Writing Paper](#Paper) 
 * [Evaluation](#Evaluation)
 * [Other](#Other)
 
@@ -102,6 +103,12 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826176/
 In week 2 heb ik samen met Donna de wekelijkse presentatie gegeven.
 In week 8 en week 14 heb ik alleen de wekelijkse presentatie gegeven. Voor deze presentaties geldt dat ik zelf de powerpoints heb gemaakt.
 
+## <a name="Paper"></a> Writing Paper
+
+In de paper heb ik de volgende hoofdstukken geschreven:
+-Feature selection (de medische verantwoording van de features.
+
+Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
 # <a name="Evaluation"></a> Evaluation
 
 # <a name="Other"></a> Other
