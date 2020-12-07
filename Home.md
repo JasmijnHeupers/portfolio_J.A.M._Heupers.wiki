@@ -56,8 +56,8 @@ https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5531101/van.all
 ## <a name="Trainmodel"></a> Training a Model
 
 Bij het trainen van het AdaBoost model heb ik de hyperparameters "learning rate" en "n_estimators" getuned. Om dit duidelijk inzichtelijk te maken heb ik deze geplot. 
-https://user-images.githubusercontent.com/72500306/101362026-e6ea4380-389f-11eb-86b8-f9e469e057fe.png
-https://user-images.githubusercontent.com/72500306/101362032-e782da00-389f-11eb-86c7-c071fff871e0.png
+![](https://user-images.githubusercontent.com/72500306/101362026-e6ea4380-389f-11eb-86b8-f9e469e057fe.png)
+![](https://user-images.githubusercontent.com/72500306/101362032-e782da00-389f-11eb-86c7-c071fff871e0.png)
 
 ## <a name="Evalmodel"></a> Evaluating a Model
 
