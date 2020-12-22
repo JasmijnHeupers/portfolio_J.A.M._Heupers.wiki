@@ -75,10 +75,9 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 <details><summary>Configuring a Model</summary>
 
 Voor de verschillend features heb ik onderbouwd waarom deze nuttig zou zijn voor het onderscheiden van bepaalde klassen. 
-https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5511118/Features.oefeningen.pdf
 
 In dit pdf-bestand is de code gezien die ik heb geschreven om een experiment uit te voeren met een aantal gekozen features. Hierbij heb ik de functies zelf geschreven.
-https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5531101/van.alles.maar.dan.beter.pdf
+
 </details>
 
 ### <a name="Trainmodel">
@@ -93,7 +92,6 @@ Bij het trainen van het AdaBoost model heb ik de hyperparameters "learning rate"
 <details><summary>Evaluating a Model</summary>
 
 Ik heb de code geschreven voor het toepassen van de ensemble methode AdaBoost.
-https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5653294/EL.polsafstand.pdf
 </details>
 
 ### <a name="Vismodel">
