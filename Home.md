@@ -129,9 +129,10 @@ Clinical Examination of the Rotator Cuff
 ### <a name="Presentations">
 <details><summary>Presentations</summary>
 
-In week 2 heb ik samen met Donna de wekelijkse presentatie gegeven.
-In week 8 en week 14 heb ik alleen de wekelijkse presentatie gegeven. Voor deze presentaties geldt dat ik zelf de powerpoints heb gemaakt.
+[Week2]: samen met Donna heb ik de presentatie gehouden en de powerpoint gemaakt 
 </details>
+
+
 
 ### <a name="Paper">
 <details><summary>Paper</summary>
