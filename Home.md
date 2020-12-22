@@ -30,10 +30,10 @@ Student nummer: 18081363
 ### <a name="DataCamp">
 <details><summary>DataCamp</summary>
 
-![](https://user-images.githubusercontent.com/72500306/97192861-a24f9080-17a8-11eb-8579-cad0f0a5d1ab.png)
-![](https://user-images.githubusercontent.com/72500306/97192835-9c59af80-17a8-11eb-97df-30fd0a24e368.png)
-![](https://user-images.githubusercontent.com/72500306/97192854-a11e6380-17a8-11eb-97fb-ccdc355c4340.png)
-![](https://user-images.githubusercontent.com/72500306/97192849-9fed3680-17a8-11eb-8e1c-e81ee8afd094.png)
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp.png)
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp1.png)
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp2.png)
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp3.png)
 </details>
 
 <details><summary>Jupyter</summary>
