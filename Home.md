@@ -56,7 +56,7 @@ Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behoren
 </details>
 
 ## <a name="Research"></a> Research Project
-### <a name="Task"></a> Task Definition
+### <a name="Task">
 <details><summary>Task Definition</summary>
 
 Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
@@ -64,7 +64,7 @@ Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvra
 In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven.
 </details>
 
-### <a name="Planning"></a> Planning
+### <a name="Planning">
 <details><summary>Planning</summary>
 
 Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt voor het gehele project. 
@@ -72,7 +72,7 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 </details>
 
 ## <a name="Predictive"></a> Predictive Analytics
-### <a name="Configmodel"></a> Configuring a Model
+### <a name="Configmodel">
 <details><summary>Configuring a Model</summary>
 
 Voor de verschillend features heb ik onderbouwd waarom deze nuttig zou zijn voor het onderscheiden van bepaalde klassen. 
@@ -82,7 +82,7 @@ In dit pdf-bestand is de code gezien die ik heb geschreven om een experiment uit
 https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5531101/van.alles.maar.dan.beter.pdf
 </details>
 
-### <a name="Trainmodel"></a> Training a Model
+### <a name="Trainmodel">
 <details><summary>Training a Model</summary>
 
 Bij het trainen van het AdaBoost model heb ik de hyperparameters "learning rate" en "n_estimators" getuned. Om dit duidelijk inzichtelijk te maken heb ik deze geplot. 
@@ -90,14 +90,14 @@ Bij het trainen van het AdaBoost model heb ik de hyperparameters "learning rate"
 ![](https://user-images.githubusercontent.com/72500306/101362032-e782da00-389f-11eb-86c7-c071fff871e0.png)
 </details>
 
-### <a name="Evalmodel"></a> Evaluating a Model
+### <a name="Evalmodel">
 <details><summary>Evaluating a Model</summary>
 
 Ik heb de code geschreven voor het toepassen van de ensemble methode AdaBoost.
 https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/files/5653294/EL.polsafstand.pdf
 </details>
 
-### <a name="Vismodel"></a> Visualizing the outcome of a model
+### <a name="Vismodel">
 <details><summary>Visualizing a Model</summary>
 
 Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking de data heb geplot.
@@ -105,7 +105,7 @@ Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking
 
 ## <a name="Domain"></a> Domain Knowledge
 
-## <a name="Literature"></a> Literature
+## <a name="Literature">
 <details><summary>Literature</summary>
 
 Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met sensordata van bewegingen en het diagnostiseren van sensordata. Ik heb de volgende nuttige artikelen gevonden:
@@ -132,14 +132,14 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826176/
 ## <a name="Preprocessing"></a> Data Preprocessing
 
 ## <a name="Communication"></a> Communication
-### <a name="Presentations"></a> Presentations
+### <a name="Presentations">
 <details><summary>Presentations</summary>
 
 In week 2 heb ik samen met Donna de wekelijkse presentatie gegeven.
 In week 8 en week 14 heb ik alleen de wekelijkse presentatie gegeven. Voor deze presentaties geldt dat ik zelf de powerpoints heb gemaakt.
 </details>
 
-### <a name="Paper"></a> Writing Paper
+### <a name="Paper">
 <details><summary>Paper</summary>
 In de paper heb ik de volgende hoofdstukken geschreven:
 -Feature selection (de medische verantwoording van de features.
