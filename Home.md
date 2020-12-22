@@ -1,3 +1,23 @@
+# Persoonlijk Portfolio
+Naam: Jasmijn Heupers   
+Student nummer: 18081363  
+
+## Research project
+### Task definition
+///
+
+Met de volgende hoofdvraag:
+	
+> <b> Which models can be added to the OR-ensemble to improve the ability to identify individuals as part of the correct patient group, using the existing data gained from a Flock of Birds system?  </b>
+		
+Om deze hoofdvraag te beantwoorden zijn te volgende deelvragen opgesteld:
+
+1. Based on the 3D animations from the Flock of Birds system, which features are promising for classifying shoulder injuries from a physiotherapeutic perspective? 
+2. Based on the data from the Flock of Birds system, which features are promising for classifying shoulder injuries from a data science perspective? 
+3. Which ensemble methods result in the highest recall given a precision of 1.0 and is medically justifiable? 
+4. What is the certain added value of the parameters that were chosen in addition to the existing ensemble? 
+5. How do patients refrain certain parts of movements and how can this be recognized in the dataset?
+
 # Inhoudsopgave
 * [Courses](#Courses)
   * [DataCamp](#DataCamp) 
