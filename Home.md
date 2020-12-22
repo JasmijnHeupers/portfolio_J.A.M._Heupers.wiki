@@ -40,7 +40,7 @@ Om deze hoofdvraag te beantwoorden zijn te volgende deelvragen opgesteld:
 * [Other](#Other)
 
 ## <a name="Courses"></a> Courses
-
+<details><summary>Nanoparticles</summary>
 ### <a name="DataCamp"></a> DataCamp
 
 ![](https://user-images.githubusercontent.com/72500306/97192861-a24f9080-17a8-11eb-8579-cad0f0a5d1ab.png)
