@@ -130,9 +130,7 @@ Clinical Examination of the Rotator Cuff
 <details><summary>Presentations</summary>
 
 [Week 2](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w1.pptx): Samen met Donna heb ik de presentatie gehouden en de powerpoint gemaakt. 
-
 [Week 8](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w8.pptx): Ik heb de presentatie gehouden en de powerpoint gemaakt.
-
 [Week 14](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w14.pptx): Ik heb de presentatie gehouden en de powerpoint gemaakt.
 </details>
 
