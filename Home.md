@@ -51,12 +51,12 @@ Om deze hoofdvraag te beantwoorden zijn te volgende deelvragen opgesteld:
 
 <details><summary>Jupiter</summary>
 
-### <a name="Jupyter"></a> Jupyter Notebooks
+### <a name="Jupyter">
 Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behorende bij de colleges gemaakt.
 </details>
 
 ## <a name="Research"></a> Research Project
-### <a ></a> Task Definition
+### <a name="Task"></a> Task Definition
 <details><summary>Task Definition</summary>
 
 Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
