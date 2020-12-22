@@ -103,8 +103,7 @@ Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking
 </details>
 
 ## <a name="Domain"></a> Domain Knowledge
-
-## <a name="Literature"> 
+### <a name="Literature"> 
 <details><summary>Literature</summary>
 
 Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met sensordata van bewegingen en het diagnostiseren van sensordata. Ik heb de volgende nuttige artikelen gevonden:
