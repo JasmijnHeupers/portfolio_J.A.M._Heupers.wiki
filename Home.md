@@ -40,7 +40,7 @@ Om deze hoofdvraag te beantwoorden zijn te volgende deelvragen opgesteld:
 * [Other](#Other)
 
 ## <a name="Courses"></a> Courses
-### <a name="DataCamp"></a> DataCamp
+### <a name="DataCamp">
 <details><summary>DataCamp</summary>
 
 ![](https://user-images.githubusercontent.com/72500306/97192861-a24f9080-17a8-11eb-8579-cad0f0a5d1ab.png)
@@ -49,7 +49,7 @@ Om deze hoofdvraag te beantwoorden zijn te volgende deelvragen opgesteld:
 ![](https://user-images.githubusercontent.com/72500306/97192849-9fed3680-17a8-11eb-8e1c-e81ee8afd094.png)
 </details>
 
-<details><summary>Jupiter</summary>
+<details><summary>Jupyter</summary>
 
 ### <a name="Jupyter">
 Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behorende bij de colleges gemaakt.
