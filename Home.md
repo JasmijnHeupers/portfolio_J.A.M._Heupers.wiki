@@ -56,7 +56,7 @@ Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behoren
 </details>
 
 ## <a name="Research"></a> Research Project
-### <a name="Task"></a> Task Definition
+### <a ></a> Task Definition
 <details><summary>Task Definition</summary>
 
 Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
