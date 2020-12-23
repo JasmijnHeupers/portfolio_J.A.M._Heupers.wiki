@@ -140,6 +140,7 @@ Clinical Examination of the Rotator Cuff
 <details><summary> Writing Paper</summary>
 Voor de paper heb ik aan de hieronder beschreven onderdelen gewerkt. Hiervoor heb ik de eerste versies geschreven, de overige groepsleden hebben waar nodig comments geplaatst ter verbetering.
 
+
 Abstract\
 3.1 Interpretability\
 3.2.1 Medical justification (Emma heeft hier ook aan meegewerkt)\
