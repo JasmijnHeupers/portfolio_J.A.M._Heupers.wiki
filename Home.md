@@ -89,8 +89,12 @@ In dit pdf-bestand is de code gezien die ik heb geschreven om een experiment uit
 
 Bij het trainen van het AdaBoost model heb ik de hyperparameters "learning rate" en "n_estimators" getuned. Om dit duidelijk inzichtelijk te maken heb ik deze geplot. Hiervoor heb ik [deze pythoncode](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20hyperparameter%20tuning.pdf) gebruikt. Deze code heb ik zelf geschreven. Aan de hand van deze code heb ik de volgende plots gemaakt. Aan de hand van deze plots heb ik de optimale learning rate en n_estimators gekozen. Voor beide hyperparameters heb ik verschillende combinaties van waarden geprobeerd.
 Hieronder zijn afbeeldingen van de plots te zien, zoals deze ook in de appendix van de paper te zien zijn. 
+Om er zeker van te zijn dat ik de beste waarde koos, heb ik rondom het hoogste punt de plot verfijnd, zodat ik preciezer kon zien wat de beste waarde van de piek was. 
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/tuning%20learning%20rate.png)
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/tuning%20n_estimators.png)
+
+
 </details>
 
 ### <a name="Evalmodel">
