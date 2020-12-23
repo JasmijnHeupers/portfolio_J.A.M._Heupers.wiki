@@ -138,7 +138,7 @@ Clinical Examination of the Rotator Cuff
 
 ### <a name="Paper">
 <details><summary> Writing Paper</summary>
-Voor de paper heb ik aan de hieronder beschreven onderdelen gewerkt. Hiervoor heb ik de eerste versies geschreven, de overige groepsleden hebben waar nodig comments geplaatst ter verbetering.
+Voor de paper heb ik aan de hieronder beschreven onderdelen gewerkt. Hiervoor heb ik de eerste versies geschreven, de overige groepsleden hebben waar nodig comments geplaatst ter verbetering.\
 
 Abstract\
 3.1 Interpretability\
