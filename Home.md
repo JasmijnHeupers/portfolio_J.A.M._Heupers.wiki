@@ -145,22 +145,28 @@ Clinical Examination of the Rotator Cuff
 Voor de paper heb ik aan de hieronder beschreven onderdelen gewerkt. Hiervoor heb ik de eerste versies geschreven, de overige groepsleden hebben waar nodig comments geplaatst ter verbetering.
 
 <details><summary> Abstract</summary>
-///
+In dit hoofdstuk heb ik kort en bondig beschreven wat wij in het project hebben gedaan en wat de lezer van de paper kan verwachten.  
 </details>
 
 <details><summary> 3.1 Interpretability</summary>
-///
+In dit hoofdstuk heb ik beschreven waarom het van belang is dat het OR-ensemble een goed te interpreteren model moet zijn. 
 </details>
 
 <details><summary> 3.2.1 Medical justification </summary>
-Emma heeft hier ook aan meegewerkt.
+In dit hoofdstuk heb ik aan de hand van medische literatuur beschreven wat de medische onderbouwing is van features die in het model gebruikt kunnen worden. Hiervoor heb ik allereerst onderzocht welke stappen een arts neemt bij het stellen van de diagnose van een rotator cuff injury. Daarbij heb ik er op gelet dat deze diagnostiserende stappen omgezet zouden kunnen worden in een feature voor in het OR-ensemble. 
 </details>
 
 <details><summary> 5.1.2 AdaBoost</summary>
-///
+In dit hoofdstuk heb ik de werking van het AdaBoost model beschreven. Ook staat er beschreven wat de resultaten van de dataset zijn als AdaBoost hierop is toegepast.  
 </details>
 
 <details><summary> 6. Discussion</summary>
+In de discussie heb ik beschreven wat de belangrijkste bevindingen van het project zijn en welke aspecten van het onderzoek een vertekend  beeld hebben kunnen geven van de uitkomst. Hier heb ik geschreven over de volgende onderdelen:\
+ - verschillende protocollen tussen de verschillende groepen;
+ - de kleine dataset;
+ - de geforceerde precisie van 1;
+ - het gebrek aan achtergrondinformatie van de testpersonen.
+
 Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven.
 </details>
 
