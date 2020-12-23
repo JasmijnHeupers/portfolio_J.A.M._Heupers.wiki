@@ -167,7 +167,6 @@ In de discussie heb ik beschreven wat de belangrijkste bevindingen van het proje
  - De geforceerde precisie van 1; <br/> 
  - Het gebrek aan achtergrondinformatie van de testpersonen.
 
-
 Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven.
 </details>
 
