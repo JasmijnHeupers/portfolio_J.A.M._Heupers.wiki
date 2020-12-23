@@ -63,7 +63,7 @@ Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvra
 
 In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven. 
 
-Klik [hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Plan%20of%20Attack.docx) voor de Plan of Attack.
+Klik [hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Plan%20of%20Attack.docx) voor het Plan of Attack.
 
 </details>
 
