@@ -161,10 +161,10 @@ In dit hoofdstuk heb ik de werking van het AdaBoost model beschreven. Ook staat 
 </details>
 
 <details><summary> 6. Discussion</summary>
-In de discussie heb ik beschreven wat de belangrijkste bevindingen van het project zijn en welke aspecten van het onderzoek een vertekend  beeld hebben kunnen geven van de uitkomst. Hier heb ik geschreven over de volgende onderdelen:
- -verschillende protocollen tussen de verschillende groepen;  
- -de kleine dataset;  
- -de geforceerde precisie van 1;  
+In de discussie heb ik beschreven wat de belangrijkste bevindingen van het project zijn en welke aspecten van het onderzoek een vertekend  beeld hebben kunnen geven van de uitkomst. Hier heb ik geschreven over de volgende onderdelen:<br/>
+ -verschillende protocollen tussen de verschillende groepen;<br/>  
+ -de kleine dataset;<br/>  
+ -de geforceerde precisie van 1; <br/> 
  -het gebrek aan achtergrondinformatie van de testpersonen.
 
 Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven.
