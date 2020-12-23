@@ -129,8 +129,8 @@ Clinical Examination of the Rotator Cuff
 ### <a name="Presentations">
 <details><summary>Presentations</summary>
 
-[Week 2](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w1.pptx): Samen met Donna heb ik de presentatie gehouden en de powerpoint gemaakt.\
-[Week 8](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w8.pptx): Ik heb de presentatie gehouden en de powerpoint gemaakt.\
+[Week 2](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w1.pptx): Samen met Donna heb ik de presentatie gehouden en de powerpoint gemaakt.
+[Week 8](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w8.pptx): Ik heb de presentatie gehouden en de powerpoint gemaakt.
 [Week 14](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Powerpoints/OE%20w14.pptx): Ik heb de presentatie gehouden en de powerpoint gemaakt.
 </details>
 
@@ -138,8 +138,17 @@ Clinical Examination of the Rotator Cuff
 
 ### <a name="Paper">
 <details><summary> Writing Paper</summary>
-Voor de paper heb ik aan de hieronder beschreven onderdelen gewerkt. Hiervoor heb ik de eerste versies geschreven, de overige groepsleden hebben waar nodig comments geplaatst ter verbetering. \
-- Abstract\- 3.1 Interpretability\- 3.2.1 Medical justification (Emma heeft hier ook aan meegewerkt)\- 5.1.2 AdaBoost\- 6. Discussion (Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven).
+Voor de paper heb ik aan de hieronder beschreven onderdelen gewerkt. Hiervoor heb ik de eerste versies geschreven, de overige groepsleden hebben waar nodig comments geplaatst ter verbetering.
+
+- Abstract
+
+- 3.1 Interpretability
+
+- 3.2.1 Medical justification (Emma heeft hier ook aan meegewerkt)
+
+- 5.1.2 AdaBoost
+
+- 6. Discussion (Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven).
 
 Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
 </details>
