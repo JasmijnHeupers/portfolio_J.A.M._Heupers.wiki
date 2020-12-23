@@ -58,9 +58,13 @@ Om deze hoofdvraag te beantwoorden zijn te volgende deelvragen opgesteld:
 4. What is the certain added value of the parameters that were chosen in addition to the existing ensemble? 
 5. How do patients refrain certain parts of movements and how can this be recognized in the dataset?
 
+### Plan of attack 
 Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
 
-In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven.
+In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven. 
+
+Klik [hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Plan%20of%20Attack.docx) voor de Plan of Attack.
+
 </details>
 
 ### <a name="Planning">
