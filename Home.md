@@ -144,13 +144,25 @@ Clinical Examination of the Rotator Cuff
 <details><summary> Writing Paper</summary>
 Voor de paper heb ik aan de hieronder beschreven onderdelen gewerkt. Hiervoor heb ik de eerste versies geschreven, de overige groepsleden hebben waar nodig comments geplaatst ter verbetering.
 
-Abstract\
-<details><summary> 3.1 Interpretabilityr</summary>
-3.1 Interpretability\
+<details><summary> Abstract</summary>
+///
 </details>
-3.2.1 Medical justification (Emma heeft hier ook aan meegewerkt)\
-5.1.2 AdaBoost\
-6. Discussion (Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven).
+
+<details><summary> 3.1 Interpretability</summary>
+///
+</details>
+
+<details><summary> 3.2.1 Medical justification </summary>
+Emma heeft hier ook aan meegewerkt.
+</details>
+
+<details><summary> 5.1.2 AdaBoost</summary>
+///
+</details>
+
+<details><summary> 6. Discussion</summary>
+Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven.
+</details>
 
 Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
 </details>
