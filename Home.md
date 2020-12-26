@@ -20,6 +20,7 @@ Student nummer: 18081363
 * [Domain Knowledgde](#Domain)
   * [Literature](#Literature)
 * [Data preprocessing](#Preprocessing)
+  * [Data Cleaning](#Cleaning)
   * [Data Explanation](#Explanation)
 * [Communication](#Communication)
   * [Presentations](#Presentations)
