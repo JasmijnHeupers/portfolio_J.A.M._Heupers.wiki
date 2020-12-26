@@ -22,6 +22,7 @@ Student nummer: 18081363
 * [Data preprocessing](#Preprocessing)
   * [Data Cleaning](#Cleaning)
   * [Data Explanation](#Explanation)
+  * [Data Visualization (exploratory)(#Exploratoryvis)
 * [Communication](#Communication)
   * [Presentations](#Presentations)
   * [Writing Paper](#Paper) 
@@ -140,6 +141,18 @@ Voor alle patiënten en oefeningen uit categorie 4 heb ik de ruis aan het begin 
 <details><summary>Data Explanation</summary>
 
 Gedurende het project waren wij het overzicht een beetje verloren wat betreft de features die wij hadden en de functies die wij daarvoor hadden gebruikt. Om een overzicht te maken heb ik [dit bestand](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Functies%20en%20features.pdf) gemaakt waarin per feature een onderbouwing staat geschreven waarom deze nuttig is voor het project. Daarnaast heb ik kort beschreven wat elke gebruikte functie doet en welke functie voor welke feature is gebruikt. 
+</details>
+
+### <a name = "Exploratoryvis">
+<details><summary>Data Visualization (exploratory)</summary>
+
+Om te kijken of er een verschil in prestatie was tussen de verschillende categorieen heb ik voor een aantal features de verdeling gevisualiseerd. 
+Zie hier een aantal voorbeelden:\
+[EL elleboogafstand](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/EL%20elleboogafstand.pdf): Hierin is te zien dat ik de afgelegde afstand van de elleboog over de x-as heb berekend, dit heb ik gedaan door de minimale x-as waarde van de maximale x-waarde af te halen. Vervolgens heb ik de linkerarm met de rechterarm vergeleken, waarna ik de minimale waarde van deze 2 heb genomen, ervanuitgaand dat de kleinste waarde hoort bij de geblesseerde arm. Al deze uitkomsten heb ik in geplot door middel van een scatterplot. Bij de scatterplot heb ik op de x-as de afgelegde afstand gezet en op de y-as de categorie. Aan de hand van deze plot was te zien of het nuttig is om de feature verder te onderzoeken. Ook is in de code te zien wat de scores zijn, waarbij er gevalideerd is door middel van stratified KFold.\
+
+[EL polsafstand](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/EL%20polsafstand.pdf): Deze is op dezelfde manier opgebouwd als EL elleboogafstand, alleen is de afgelegde afstand van de pols bepaald, in plaats van de elleboog. Daarnaast heb ik bij deze feature er ook nog voor gekozen om categorie 1,2 en 3 samen te voegen en deze te vergelijken met categorie 4. Dit zag er [zo](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/EL%20polsafstand%204%20onderscheiden.pdf) uit.
+
+
 </details>
 
 ## <a name="Communication"></a> Communication
