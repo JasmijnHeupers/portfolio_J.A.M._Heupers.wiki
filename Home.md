@@ -79,8 +79,6 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 ### <a name="Configmodel">
 <details><summary>Configuring a Model</summary>
 
-Voor de verschillend features heb ik onderbouwd waarom deze nuttig zou zijn voor het onderscheiden van bepaalde klassen. 
-
 In dit pdf-bestand is de code gezien die ik heb geschreven om een experiment uit te voeren met een aantal gekozen features. Hierbij heb ik de functies zelf geschreven.
 
 </details>
@@ -99,7 +97,7 @@ Klik [hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main
 ### <a name="Evalmodel">
 <details><summary>Evaluating a Model</summary>
 
-Ik heb de code geschreven voor het toepassen van de ensemble methode AdaBoost.
+Ik heb [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20met%20boom.pdf) geschreven voor het trainen van de ensemble methode AdaBoost. Daarbij heb ik gebruik gemaakt stratified KFold als crossvalidation. In deze code heb ik ook de meest belangrijke features geprint en ook heb ik de bomen geprint. Aan de hand van de trainingsdata heb ik de beste instellingen voor de hyperparameters gekozen.. Om de scores van AdaBoost te kunnen vergelijken heb ik [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20testen.pdf) geschreven waarin de testdata wordt getest op het getrainde model. De resultaten en de verschillen ten opzichte van het OR-ensemble heb ik beschreven in het hoofdstuk 5.1.2 van de paper en in de tabel van hoofdstuk 5. 
 </details>
 
 ### <a name="Vismodel">
