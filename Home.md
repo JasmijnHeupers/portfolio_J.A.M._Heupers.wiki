@@ -20,6 +20,7 @@ Student nummer: 18081363
 * [Domain Knowledgde](#Domain)
   * [Literature](#Literature)
 * [Data preprocessing](#Preprocessing)
+  * [Data Explanation](#Explanation)
 * [Communication](#Communication)
   * [Presentations](#Presentations)
   * [Writing Paper](#Paper) 
@@ -131,6 +132,11 @@ Clinical Examination of the Rotator Cuff
 </details>
 
 ## <a name="Preprocessing"></a> Data Preprocessing
+### <a name="Explanation">
+<details><summary>Data Explanation</summary>
+
+Gedurende het project waren wij het overzicht een beetje verloren wat betreft de features die wij hadden en de functies die wij daarvoor hadden gebruikt. Om een overzicht te maken heb ik [dit bestand](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Functies%20en%20features.pdf) gemaakt waarin per feature een onderbouwing staat geschreven waarom deze nuttig is voor het project. Daarnaast heb ik kort beschreven wat elke gebruikte functie doet en welke functie voor welke feature is gebruikt. 
+</details>
 
 ## <a name="Communication"></a> Communication
 ### <a name="Presentations">
