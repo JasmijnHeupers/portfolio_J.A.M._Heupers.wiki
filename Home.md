@@ -130,6 +130,12 @@ Clinical Examination of the Rotator Cuff
 </details>
 
 ## <a name="Preprocessing"></a> Data Preprocessing
+### <a name="Cleaning">
+<details><summary>Data Cleaning</summary>
+
+Voor alle patiënten en oefeningen uit categorie 4 heb ik de ruis aan het begin en het eind van de oefening weggeknipt. Per oefening heb ik aan de hand van de animaties bepaald op welk frame de patient begint met de oefening en wanneer de patient klaar is met de oefening. Op deze mannier worden de features niet beïnvloed door de ruis in de oefeningen. [Klik hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/cleaning%20cat4.pdf) voor de tabel waarin te zien is tussen welke frames de oefeningen worden uitgevoerd. Emma en Donna hebben de overige categorieën gecleaned en Danny heeft ervoor gezorgd dat de frames daadwerkelijk worden weggeknipt.
+</details>
+
 ### <a name="Explanation">
 <details><summary>Data Explanation</summary>
 
