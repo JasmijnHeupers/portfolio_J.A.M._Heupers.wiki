@@ -101,7 +101,7 @@ Ik heb [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/bl
 </details>
 
 ### <a name="Vismodel">
-<details><summary>Visualizing a Model</summary>
+<details><summary>Visualizing the outcome of a Model</summary>
 
 Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking de data heb geplot.
 </details>
