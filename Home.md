@@ -153,6 +153,11 @@ Zie hier een aantal voorbeelden:
 
 [EL polsafstand](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/EL%20polsafstand.pdf): Deze is op dezelfde manier opgebouwd als EL elleboogafstand, alleen is de afgelegde afstand van de pols bepaald, in plaats van de elleboog. Daarnaast heb ik bij deze feature er ook nog voor gekozen om categorie 1,2 en 3 samen te voegen en deze te vergelijken met categorie 4. Dit zag er [zo](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/EL%20polsafstand%204%20onderscheiden.pdf) uit.
 
+[EL schouderhoogte](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/EL%20schouderhoogte.pdf) en [AF schouderafstand](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AF%20schouderafstand.pdf): Deze features zijn weer op dezelfde manier opgebouwd als EL elleboogstand, alleen is hier het verschil in hoogte (over de z-as) bepaald van de schouders. 
+
+[AB schouder elleboog hoogte](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AB%20schouder%20elleboog%20hoogte.pdf): In dit bestand is er gezocht naar een verband tussen de hoogte van de schouder bij de maximale ellebooghoogte. Een scatterplot met op de x-as de schouderhoogte en op de y-as de maximale ellebooghoogte laat weinig zien. Daarnaast is er een scatterplot gemaakt met op de y-as de categorie en op de x-as de schouderhoogte bij de maximale ellebooghoogte. Deze feature gaf niet al te beste scores.
+
+[AB symmetrie ellebogen](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AB%20Symmetrie%20ellebogen%201%20onderscheiden.pdf): In deze code is de symmetrie in de ellebogen bij de oefening AB onderzocht. Hierbij is er per frame het verschil van de z-waarde tussen links en rechts bepaald. Alle verschillen zijn bij elkaar opgeteld en gedeeld door het aantal frames. Op deze manier kunnen de patiënten met elkaar vergeleken worden. Bij deze code is categorie 1 vergeleken met de categorieën 2,3 en 4. Zo is er een scatterplot gemaakt met het gemiddelde verschil per frame. Op de x-as is dit gemiddelde verschil gezet en op de y-as de categorie (dus in dit geval categorie 1 of niet-categorie 1).
 
 </details>
 
