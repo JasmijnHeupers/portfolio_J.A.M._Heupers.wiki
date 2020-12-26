@@ -79,7 +79,7 @@ Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt vo
 ### <a name="Configmodel">
 <details><summary>Configuring a Model</summary>
 
-In dit pdf-bestand is de code gezien die ik heb geschreven om een experiment uit te voeren met een aantal gekozen features. Hierbij heb ik de functies zelf geschreven.
+In [dit bestand](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/features%20overzicht.pdf) is de code gezien die ik heb geschreven om een experiment uit te voeren met een aantal gekozen features. De functies symmetrie, afstand, schouderhoogte, maxhoogte, hoek en beweging heb ik zelf geschreven. Deze code is nog redelijk aan het begin van het project gemaakt, deze code wordt dus in het eindproduct niet meer gebruikt. Het is door anderen uit de projectgroep overzichtelijker en efficiënter toegepast op de dataset. 
 
 </details>
 
