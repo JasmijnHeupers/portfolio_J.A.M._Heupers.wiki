@@ -22,7 +22,7 @@ Student nummer: 18081363
 * [Data preprocessing](#Preprocessing)
   * [Data Cleaning](#Cleaning)
   * [Data Explanation](#Explanation)
-  * [Data Visualization (exploratory)(#Exploratoryvis)
+  * [Data Visualization (exploratory)](#Exploratoryvis)
 * [Communication](#Communication)
   * [Presentations](#Presentations)
   * [Writing Paper](#Paper) 
