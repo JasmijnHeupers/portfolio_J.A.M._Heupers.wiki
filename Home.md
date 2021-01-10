@@ -48,18 +48,8 @@ Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behoren
 ## <a name="Research"></a> Research Project
 ### <a name="Task">
 <details><summary>Task Definition</summary>
-
-Met de volgende hoofdvraag:
 	
-> <b> Which models can be added to the OR-ensemble to improve the ability to identify individuals as part of the correct patient group, using the existing data gained from a Flock of Birds system?  </b>
-		
-Om deze hoofdvraag te beantwoorden zijn te volgende deelvragen opgesteld:
-
-1. Based on the 3D animations from the Flock of Birds system, which features are promising for classifying shoulder injuries from a physiotherapeutic perspective? 
-2. Based on the data from the Flock of Birds system, which features are promising for classifying shoulder injuries from a data science perspective? 
-3. Which ensemble methods result in the highest recall given a precision of 1.0 and is medically justifiable? 
-4. What is the certain added value of the parameters that were chosen in addition to the existing ensemble? 
-5. How do patients refrain certain parts of movements and how can this be recognized in the dataset?
+Het doel van het project was het verder uitbreiden van het al eerder bedachte OR-ensemble. Dit moest uitgebreid worden door nieuwe, en betere, features toe te voegen aan het OR-ensemble. 
 
 ### Plan of attack 
 Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
