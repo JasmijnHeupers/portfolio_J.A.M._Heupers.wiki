@@ -15,14 +15,19 @@ Student nummer: 18081363
   * [Conclusions](#Conclusions)
   * [Planning](#Planning)
 * [Predictive Analytics](#Predictive)
+  * [Selecting a model](#Selecting)
   * [Configuring a Model](#Configmodel)
   * [Training a Model](#Trainmodel)
   * [Evaluating a Model](#Evalmodel)
   * [Visualizing the outcome of a model](#Vismodel)
 * [Domain Knowledgde](#Domain)
+  * [Introduction of the subject field](#Introduction)
   * [Literature](#Literature)
+  * [Explanation of terminology](#Explanation)
 * [Data preprocessing](#Preprocessing)
+  * [Data Exploration](#Exploration)
   * [Data Cleaning](#Cleaning)
+  * [Data Preparation](#Preparation)
   * [Data Explanation](#Explanation)
   * [Data Visualization (exploratory)](#Exploratoryvis)
 * [Communication](#Communication)
@@ -84,6 +89,11 @@ Daarnaast hebben wij een [trellobord](https://trello.com/b/qDsYp6bk/ortho-projec
 </details>
 
 ## <a name="Predictive"></a> Predictive Analytics
+
+### <a name="Selecting">
+<details><summary>Selecting a Model</summary>
+</details>
+
 ### <a name="Configmodel">
 <details><summary>Configuring a Model</summary>
 
@@ -115,6 +125,11 @@ Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking
 </details>
 
 ## <a name="Domain"></a> Domain Knowledge
+
+### <a name="Introduction"> 
+<details><summary>Introduction of the subject field</summary>
+</details>
+
 ### <a name="Literature"> 
 <details><summary>Literature</summary>
 
@@ -137,11 +152,24 @@ Clinical Examination of the Rotator Cuff
 [klik hier](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826176/)
 </details>
 
+### <a name="Explanation">
+<details><summary>Explanation of Terminology </summary>
+</details>
+
 ## <a name="Preprocessing"></a> Data Preprocessing
+
+### <a name="Exploration">
+<details><summary>Data Exploration</summary>
+</details>
+
 ### <a name="Cleaning">
 <details><summary>Data Cleaning</summary>
 
 Voor alle patiënten en oefeningen uit categorie 4 heb ik de ruis aan het begin en het eind van de oefening weggeknipt. Per oefening heb ik aan de hand van de animaties bepaald op welk frame de patient begint met de oefening en wanneer de patient klaar is met de oefening. Op deze mannier worden de features niet beïnvloed door de ruis in de oefeningen. [Klik hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/cleaning%20cat4.pdf) voor de tabel waarin te zien is tussen welke frames de oefeningen worden uitgevoerd. Emma en Donna hebben de overige categorieën gecleaned en Danny heeft ervoor gezorgd dat de frames daadwerkelijk worden weggeknipt.
+</details>
+
+### <a name="Preparation">
+<details><summary>Data Preparation</summary>
 </details>
 
 ### <a name="Explanation">
