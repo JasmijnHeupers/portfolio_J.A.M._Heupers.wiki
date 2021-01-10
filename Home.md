@@ -133,19 +133,14 @@ Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking
 
 Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met sensordata van bewegingen en het diagnostiseren van sensordata. Ik heb de volgende nuttige artikelen gevonden:
 
-Schouderprobleem detectie met behulp van de Kinect [klik hier](https://docplayer.nl/124928258-Schouderprobleem-detectie-met-behulp-van-de-kinect.html)
-
+Schouderprobleem detectie met behulp van de Kinect [klik hier](https://docplayer.nl/124928258-Schouderprobleem-detectie-met-behulp-van-de-kinect.html)<br/>
 Measurement of three dimensional shoulder movement patterns with an electromagnetic tracking device in patients with a frozen shoulder
-[klik hier](https://ard.bmj.com/content/61/2/115)
-
+[klik hier](https://ard.bmj.com/content/61/2/115)<br/>
 3D Analysis of Upper Limbs Motion during Rehabilitation Exercises Using the KinectTM Sensor:  Development, Laboratory Validation and Clinical Application
-[klik hier](https://www.mdpi.com/1424-8220/18/7/2216/htm)
-
-Classification of Walking Patterns in Parkinson’s Disease Patients Based on Inertial Sensor Data [klik hier](https://www.researchgate.net/profile/Mirjana_Popovic/publication/224197918_Classification_of_walking_patterns_in_Parkinson%27s_disease_patients_based_on_inertial_sensor_data/links/5770eac808ae842225abfa20/Classification-of-walking-patterns-in-Parkinsons-disease-patients-based-on-inertial-sensor-data.pdf)
-
+[klik hier](https://www.mdpi.com/1424-8220/18/7/2216/htm)<br/>
+Classification of Walking Patterns in Parkinson’s Disease Patients Based on Inertial Sensor Data [klik hier](https://www.researchgate.net/profile/Mirjana_Popovic/publication/224197918_Classification_of_walking_patterns_in_Parkinson%27s_disease_patients_based_on_inertial_sensor_data/links/5770eac808ae842225abfa20/Classification-of-walking-patterns-in-Parkinsons-disease-patients-based-on-inertial-sensor-data.pdf)<br/>
 Classification of K-Pop Dance Movements Based on Skeleton Information Obtained by a Kinect Sensor
-[klik hier](https://www.mdpi.com/1424-8220/17/6/1261/htm)
-
+[klik hier](https://www.mdpi.com/1424-8220/17/6/1261/htm)<br/>
 Clinical Examination of the Rotator Cuff
 [klik hier](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826176/)
 </details>
