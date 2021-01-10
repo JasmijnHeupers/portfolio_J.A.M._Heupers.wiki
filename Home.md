@@ -87,7 +87,8 @@ Daarnaast hebben wij een [trellobord](https://trello.com/b/qDsYp6bk/ortho-projec
 ### <a name="Selecting">
 <details><summary>Selecting a Model</summary>
 
-Er zijn verschillende ensemble methodes vergeleken met het OR-ensemble om te controleren of het OR-ensemble daadwerkelijk de beste methode is. Aan de hand van 
+Er zijn verschillende ensemble methodes vergeleken met het OR-ensemble om te controleren of het OR-ensemble daadwerkelijk de beste methode is. Aan de hand van [dit artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20lit.pdf) heb ik besloten het model AdaBoost te testen. Bij het zoeken naar geschikte literatuur heb ik vooral gelet op het gebruik van ensemble methodes in de medische wereld. 
+
 </details>
 
 ### <a name="Configmodel">
