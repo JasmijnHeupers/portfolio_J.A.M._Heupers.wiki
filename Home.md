@@ -6,9 +6,7 @@ Student nummer: 18081363
 
 
 # Inhoudsopgave
-* [Courses](#Courses)
-  * [DataCamp](#DataCamp) 
-  * [Jupyter Notebooks](#Jupyter)
+* [Datacamp Courses](#DataCamp)
 * [Research Project](#Research)
   * [Task Definition](#Task)
   * [Evaluation](#RPEval)
@@ -39,8 +37,7 @@ Student nummer: 18081363
   * [Group Project](#GroupProject)
 * [Other](#Other)
 
-## <a name="Courses"></a> Courses
-### <a name="DataCamp">
+## <a name="DataCamp">
 <details><summary>DataCamp</summary>
 
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp.png)
