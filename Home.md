@@ -11,6 +11,8 @@ Student nummer: 18081363
   * [Jupyter Notebooks](#Jupyter)
 * [Research Project](#Research)
   * [Task Definition](#Task)
+  * [Evaluation](#RPEval)
+  * [Conclusions](#Conclusions)
   * [Planning](#Planning)
 * [Predictive Analytics](#Predictive)
   * [Configuring a Model](#Configmodel)
@@ -59,6 +61,17 @@ Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvra
 
 In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven. 
 [Klik hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Plan%20of%20Attack.pdf) voor het Plan of Attack.
+
+</details>
+
+### <a name="RPEval">
+<details><summary>Evaluation</summary>
+Het door ons uitgevoerde project zou in een vervolg nog uitgebreid/aangepast kunnen worden door de volgende punten: </br>
+
+</details>
+
+### <a name="Conclusions">
+<details><summary>Conclusions</summary>
 
 </details>
 
