@@ -158,11 +158,15 @@ Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met s
 </details>
 
 <details><summary>Classification of K-Pop Dance Movements Based on Skeleton Information Obtained by a Kinect Sensor </summary>
-[Klik hier](https://www.mdpi.com/1424-8220/17/6/1261/htm)
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Classification%20of%20K-Pop%20Dance%20Movements%20Based%20on%20Skeleton%20Information%20Obtained%20by%20a%20Kinect%20Sensor.pdf)
+
 </details>
 
 <details><summary>Clinical Examination of the Rotator Cuff </summary>
-[Klik hier](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826176/)
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Clinical%20Examination%20of%20the%20Rotator%20Cuff.pdf)
+
 </details>
 </details>
 
