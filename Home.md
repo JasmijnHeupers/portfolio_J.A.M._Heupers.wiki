@@ -46,12 +46,6 @@ Student nummer: 18081363
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp3.png)
 </details>
 
-<details><summary>Jupyter</summary>
-
-### <a name="Jupyter">
-Om mijn vaardigheid in Jupyter notebooks te ontwikkelen heb ik tutorials behorende bij de colleges gemaakt.
-</details>
-
 ## <a name="Research"></a> Research Project
 ### <a name="Task">
 <details><summary>Task Definition</summary>
