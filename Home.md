@@ -65,13 +65,12 @@ In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven
 Het door ons uitgevoerde project zou in een vervolg nog uitgebreid/aangepast kunnen worden door de volgende punten: <br/>
 - De data dat in dit project is gebruikt is verzameld in verschillende studies, waarin niet 1 vast protocol is gevolgd. Het maken van 1 protocol en het daarna meten van nieuwe data zou ervoor zorgen dat er geen protocol wordt gemeten, maar daadwerkelijk de verschillen in armfunctie; <br/>
 - De gebruikte dataset was erg klein, dit betekent dat er weinig data was om op te trainen. Meer data kan helpen om nog betere voorspellingen te maken; <br/>
--
-
 
 </details>
 
 ### <a name="Conclusions">
 <details><summary>Conclusions</summary>
+Het door ons gecreëerde OR-ensemble gaf goeie resultaten: vooral het onderscheiden van niet-patiënten was bijna perfect. Het onderscheiden van patiënten met een rotator cuff blessure van een andere schouderblessure ging minder goed. Ook bleek dat het Random Forest eigenlijk betere resultaten gaf dan ons OR-ensemble. 
 
 </details>
 
@@ -87,6 +86,8 @@ Daarnaast hebben wij een [trellobord](https://trello.com/b/qDsYp6bk/ortho-projec
 
 ### <a name="Selecting">
 <details><summary>Selecting a Model</summary>
+
+Er zijn verschillende ensemble methodes vergeleken met het OR-ensemble om te controleren of het OR-ensemble daadwerkelijk de beste methode is. Aan de hand van 
 </details>
 
 ### <a name="Configmodel">
