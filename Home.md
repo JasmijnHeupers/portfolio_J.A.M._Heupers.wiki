@@ -27,6 +27,9 @@ Student nummer: 18081363
   * [Presentations](#Presentations)
   * [Writing Paper](#Paper) 
 * [Evaluation](#Evaluation)
+  * [Own Contribution](#Contribution)
+  * [Learning Objectives](#Learning)
+  * [Group Project](#GroupProject)
 * [Other](#Other)
 
 ## <a name="Courses"></a> Courses
@@ -192,10 +195,40 @@ In de discussie heb ik beschreven wat de belangrijkste bevindingen van het proje
 Emma en Beau hebben de onderdelen Future research en Factor hierin geschreven.
 </details>
 
+<details><summary> 7. Conclusion</summary>
+In de conclusie heb ik kort en helder beschreven wat het eindresultaat van het onderzoek was.
+</details>
+
 Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
 </details>
 
 ## <a name="Evaluation"></a> Evaluation
+### <a name="Contribution">
+<details><summary>Own Contribution</summary>
+<b>S</b> <br/> 
+<b>T</b> <br/> 
+<b>A</b> <br/> 
+<b>R</b> <br/> 
+<b>R</b> 
+</details>
+
+### <a name="Learning">
+<details><summary>Learning Objectives</summary>
+<b>S</b> <br/> 
+<b>T</b> <br/> 
+<b>A</b> <br/> 
+<b>R</b> <br/> 
+<b>R</b> 
+</details>
+
+### <a name="GroupProject">
+<details><summary>Group Project</summary>
+<b>S</b> <br/> 
+<b>T</b> <br/> 
+<b>A</b> <br/> 
+<b>R</b> <br/> 
+<b>R</b> 
+</details>
 
 ## <a name="Other"></a> Other
 
