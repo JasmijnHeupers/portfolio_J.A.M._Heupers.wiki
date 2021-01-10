@@ -39,6 +39,7 @@ Student nummer: 18081363
 
 ## <a name="DataCamp"></a> DataCamp courses
 <details><summary>DataCamp</summary>
+Ik heb alle datacamp opdrachten zelf afgerond.
 
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp.png)
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp1.png)
