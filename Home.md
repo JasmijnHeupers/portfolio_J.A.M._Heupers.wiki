@@ -134,7 +134,8 @@ Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking
 Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met sensordata van bewegingen en het diagnostiseren van sensordata. Ik heb de volgende nuttige artikelen gevonden:
 
 <details><summary>Schouderprobleem detectie met behulp van de Kinect </summary>
-[Klik hier](https://docplayer.nl/124928258-Schouderprobleem-detectie-met-behulp-van-de-kinect.html) 
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Schouderprobleem%20detectie%20met%20behulp%20van%20de%20Kinect.pdf)
 
 </details>
 
