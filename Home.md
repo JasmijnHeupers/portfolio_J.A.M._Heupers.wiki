@@ -37,7 +37,7 @@ Student nummer: 18081363
   * [Group Project](#GroupProject)
 * [Other](#Other)
 
-# <a name="DataCamp">
+## <a name="DataCamp"></a DataCamp courses>
 <details><summary>DataCamp</summary>
 
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/datacamp.png)
