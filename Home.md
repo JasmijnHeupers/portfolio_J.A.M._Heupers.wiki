@@ -79,7 +79,8 @@ Het door ons uitgevoerde project zou in een vervolg nog uitgebreid/aangepast kun
 <details><summary>Planning</summary>
 
 Bij het schrijven van het Plan van Aanpak heb ik een globale planning gemaakt voor het gehele project. 
-![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/planning.png) 
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/planning.png) </br>
+Daarnaast hebben wij een [trellobord](https://trello.com/b/qDsYp6bk/ortho-project) bijgehouden. Hierin zetten wij in het begin van de week de taken voor die week en verdeelden wij deze taken. Danny had hier de rol van scrummaster. Gedurende week werd het bord ge-update en aangevuld waar nodig. 
 </details>
 
 ## <a name="Predictive"></a> Predictive Analytics
