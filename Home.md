@@ -140,15 +140,21 @@ Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met s
 </details>
 
 <details><summary>Measurement of three dimensional shoulder movement patterns with an electromagnetic tracking device in patients with a frozen shoulder </summary>
-[Klik hier](https://ard.bmj.com/content/61/2/115)
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Measurement%20of%20three%20dimensional%20shoulder%20movement%20patterns%20with%20an%20electromagnetic%20tracking%20device%20in%20patients%20with%20a%20frozen%20shoulder.pdf)
+
 </details>
 
 <details><summary>3D Analysis of Upper Limbs Motion during Rehabilitation Exercises Using the KinectTM Sensor:  Development, Laboratory Validation and Clinical Application </summary>
-[Klik hier](https://www.mdpi.com/1424-8220/18/7/2216/htm)
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Analysis%20of%20Upper%20Limbs%20Motion.pdf)
+
 </details>
 
 <details><summary>Classification of Walking Patterns in Parkinson’s Disease Patients Based on Inertial Sensor Data </summary>
-[Klik hier](https://www.researchgate.net/profile/Mirjana_Popovic/publication/224197918_Classification_of_walking_patterns_in_Parkinson%27s_disease_patients_based_on_inertial_sensor_data/links/5770eac808ae842225abfa20/Classification-of-walking-patterns-in-Parkinsons-disease-patients-based-on-inertial-sensor-data.pdf)
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Classification%20of%20Walking%20Patterns%20in%20Parkinson’s%20Disease%20Patients%20Based%20on%20Inertial%20Sensor%20Data.pdf)
+
 </details>
 
 <details><summary>Classification of K-Pop Dance Movements Based on Skeleton Information Obtained by a Kinect Sensor </summary>
