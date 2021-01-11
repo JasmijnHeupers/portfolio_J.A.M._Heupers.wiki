@@ -193,6 +193,9 @@ Voor alle patiënten en oefeningen uit categorie 4 heb ik de ruis aan het begin 
 
 ### <a name="Preparation">
 <details><summary>Data Preparation</summary>
+
+Door andere groepsleden is de data van de verschillende groepen geschaald, zodat de waardes van de verschillende groepen binnen dezelfde range vallen. Ook kon op deze manier het verschil in lengte van de testpersonen weggenomen worden. Het schalen is gebaseerd op de lengte van de bovenarm. De gemiddelde lengte van de bovenarmen was op lengte 1 gezet. Het was mijn taak om te controleren of het schalen goed was gegaan. Hierbij heb ik gekeken naar de lengte van de onderarm en de verhouding tussen de lengte van de onderarm en de bovenarm. Allereerst viel het mij op dat de gemiddelde lengte van de bovenarm niet gelijk was aan 1. Dit kwam doordat er tijdens het cleanen data was weggeknipt, waardoor de gemiddelde lengte van de armen was veranderd. Door mijn bevinding heeft Danny de data opnieuw geschaald. Daarna heb ik gekeken naar de verhoudingen tussen de onderarm en de bovenarm. Doordat de sensoren over de huid glijden zijn de lengtes van de armdelen niet constant. Per frame heb ik de verhouding bekeken en vervolgens heb ik de minimale waarde en de maximale waarde van de verhouding bekeken. Ik heb een willekeurige steekproef van patiënten uit de verschillende categorieën bekeken of de minimale en maximale waardes acceptabel zijn. [Klik hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/valideren%20onderarm.pdf) voor de notebook wat ik heb gebruikt. Hierin kun je zien dat voor deze willekeurige patiënt, die de oefening AF uitvoert, de verhouding binnen acceptabele marges ligt.  
+
 </details>
 
 ### <a name="Explanation">
