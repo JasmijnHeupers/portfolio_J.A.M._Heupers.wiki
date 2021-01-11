@@ -290,10 +290,10 @@ Ik merkte al vroeg in het project dat ik best wel een achterstand had op het geb
 Hieronder zal ik 1 voorbeeld in STARR uitwerken. <br/> 
 <br/> 
 <b>S</b> In het begin van het project was het nodig om op zoek te gaan naar nieuwe features <br/> 
-<b>T</b> <br/> 
-<b>A</b> <br/> 
-<b>R</b> <br/> 
-<b>R</b> 
+<b>T</b> Ik had als specifieke taak, de opdracht om features te zoeken aan de hand van de EL oefening. <br/> 
+<b>A</b> Ik ben begonnen met het analyseren van de animaties die gemaakt zijn van de sensordata. Aan de hand van deze animaties ging ik letten op de verschillen tussen mensen uit de patiëntgroep ten opzichte van mensen uit de controlegroep. Als ik een opvallend verschil had gevonden noteerde ik dit en maakte ik een plan om deze bevinding om te zetten in een stukje code waarna het gebruikt kon worden als feature. Omdat het zoeken naar features mij goed af ging, heb ik wat werk van de andere groepsgenoten overgenomen door mee te helpen zoeken naar features in de andere categorieën. <br/> 
+<b>R</b> De code die ik had geschreven voor het maken van de nieuwe features werkte op zich zoals het zou moeten, maar ik had het niet heel efficiënt geprogrammeerd. Ik heb de andere groepsleden gevraagd mij te helpen met het logischer programmeren. Het resultaat was dat er een heleboel nieuwe features gemaakt waren, die toegevoegd konden worden aan het OR-ensemble en een verbetering voor dit ensemble zouden kunnen betekenen. <br/> 
+<b>R</b> Aan de ene kant vond ik het wel heel frustrerend dat de codes die ik had geschreven voor het maken van de features verbeterd werd, maar als ik er nu op terugdenk heeft de feedback die ik daarop had gekregen mij heel veel bijgebracht over het efficiënter programmeren. Ook is het jammer dat we direct heel veel op zoek zijn gegaan naar heel veel features, zonder specifiek plan. Achteraf had het misschien beter geweest om eerst een plan te maken over de features die handig waren geweest en daarna deze op een efficiënte manier te maken. 
 </details>
 
 ### <a name="GroupProject">
