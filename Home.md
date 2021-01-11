@@ -4,7 +4,6 @@ Student nummer: 18081363
 
 
 
-
 # Inhoudsopgave
 * [Datacamp Courses](#DataCamp)
 * [Research Project](#Research)
@@ -50,7 +49,8 @@ Ik heb alle datacamp opdrachten zelf afgerond.
 ## <a name="Research"></a> Research Project
 ### <a name="Task">
 <details><summary>Task Definition</summary>
-	
+
+Om kosten en tijd te besparen bij een fysiotherapeut of orthopeed zou een eerste diagnose van een rotatorcuff injury al in de wachtkamer gemaakt kunnen worden. Dit zou gedaan kunnen worden door middel van video-opnames, waarna de computer bepaald of er sprake is van een rotatorcuff injury of niet. In een eerdere uitvoering van dit project is het OR-ensemble bedacht. Dit OR-ensemble maakt op basis van sensordata een beslissing of iemand zo'n schouderblessure heeft of niet. 
 Het doel van het project was het verder uitbreiden van het al eerder bedachte OR-ensemble. Dit moest uitgebreid worden door nieuwe, en betere, features toe te voegen aan het OR-ensemble. 
 
 ### Plan of attack 
@@ -66,6 +66,7 @@ In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven
 Het door ons uitgevoerde project zou in een vervolg nog uitgebreid/aangepast kunnen worden door de volgende punten: <br/>
 - De data dat in dit project is gebruikt is verzameld in verschillende studies, waarin niet 1 vast protocol is gevolgd. Het maken van 1 protocol en het daarna meten van nieuwe data zou ervoor zorgen dat er geen protocol wordt gemeten, maar daadwerkelijk de verschillen in armfunctie; <br/>
 - De gebruikte dataset was erg klein, dit betekent dat er weinig data was om op te trainen. Meer data kan helpen om nog betere voorspellingen te maken; <br/>
+- Wij hebben gewerkt met sensordata. In het geval dat dit in de praktijk wordt toegepast zou het nuttiger zijn om echt te werken met cameraopnames, waar dus geen sensoren voor nodig zijn. Er zal dus meer onderzoek nodig zijn om het OR-ensemble zo te kunnen gebruiken dat er geen sensoren aan te pas hoeven te komen. 
 
 </details>
 
