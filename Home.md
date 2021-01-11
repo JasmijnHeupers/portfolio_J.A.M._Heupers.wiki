@@ -275,7 +275,8 @@ Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch door
 ## <a name="Evaluation"></a> Evaluation
 ### <a name="Contribution">
 <details><summary>Own Contribution</summary>
-<b>S</b> <br/> 
+Hieronder zal ik 1 voorbeeld in STARR uitwerken. <br/> 
+<b>S</b> Om te testen dat het OR-ensemble de beste ensemble methode is voor onze data, was het nodig om dit te vergelijken met andere ensemble methodes. <br/> 
 <b>T</b> <br/> 
 <b>A</b> <br/> 
 <b>R</b> <br/> 
@@ -284,7 +285,11 @@ Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch door
 
 ### <a name="Learning">
 <details><summary>Learning Objectives</summary>
-<b>S</b> <br/> 
+In dit project heb ik mijn kennis op verschillende gebieden kunnen ontwikkelen. Naast dat ik nog niet eerder zo lang en zo intensief aan 1 project heb, heb ik veel geleerd over hoe het is om zo nauw samen te werken met dezelfde mensen. Ik denk dat dit een goede voorbereiding zal zijn op mijn stage. <br/> 
+Ik merkte al vroeg in het project dat ik best wel een achterstand had op het gebied van programmeerkennis. Ik heb direct geprobeerd dit in te halen door veel te werken aan de datadamp opdrachten en de tutorials op Jupyter notebooks. Door veel te oefenen, en veel vragen te stellen aan mijn groepsgenoten heb ik mij veel kunnen ontwikkelen op dit gebied. Waar ik in het begin nog vaak hulp moest inschakelen en nog redelijk wat feedback kreeg, lukte het me na verloop van tijd zelfstandig volledig werkende notebooks te maken.  <br/> 
+Hieronder zal ik 1 voorbeeld in STARR uitwerken. <br/> 
+<br/> 
+<b>S</b> In het begin van het project was het nodig om op zoek te gaan naar nieuwe features <br/> 
 <b>T</b> <br/> 
 <b>A</b> <br/> 
 <b>R</b> <br/> 
