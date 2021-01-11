@@ -175,7 +175,7 @@ Dit artikel gaat over de diagnosestelling van een rotatorcuff injury. Dit artike
 
 </details>
 
-<details><summary>Clinical Examination of the Rotator Cuff </summary>
+<details><summary>MR Image classification using adaboost for brain tumor type </summary>
 
 [Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20lit.pdf)
 <br/>
