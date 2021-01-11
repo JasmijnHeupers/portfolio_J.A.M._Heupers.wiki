@@ -113,7 +113,7 @@ Klik [hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main
 ### <a name="Evalmodel">
 <details><summary>Evaluating a Model</summary>
 
-Ik heb [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20met%20boom.pdf) geschreven voor het trainen van de ensemble methode AdaBoost. Daarbij heb ik gebruik gemaakt stratified KFold als crossvalidation. In deze code heb ik ook de meest belangrijke features geprint en ook heb ik de bomen geprint. Aan de hand van de trainingsdata heb ik de beste instellingen voor de hyperparameters gekozen.. Om de scores van AdaBoost te kunnen vergelijken heb ik [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20testen.pdf) geschreven waarin de testdata wordt getest op het getrainde model. De resultaten en de verschillen ten opzichte van het OR-ensemble heb ik beschreven in het hoofdstuk 5.1.2 van de paper en in de tabel van hoofdstuk 5. 
+Ik heb [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20met%20boom.pdf) geschreven voor het trainen van de ensemble methode AdaBoost. Daarbij heb ik gebruik gemaakt stratified KFold als crossvalidation. In deze code heb ik ook de meest belangrijke features geprint en ook heb ik de bomen geprint. Aan de hand van de trainingsdata heb ik de beste instellingen voor de hyperparameters gekozen. Om de scores van AdaBoost te kunnen vergelijken heb ik [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20testen.pdf) geschreven waarin de testdata wordt getest op het getrainde model. De resultaten en de verschillen ten opzichte van het OR-ensemble heb ik beschreven in het hoofdstuk 5.1.2 van de paper en in de tabel van hoofdstuk 5. 
 </details>
 
 ### <a name="Vismodel">
@@ -135,37 +135,42 @@ Voor het literatuuronderzoek heb ik gezocht naar artikelen over het werken met s
 
 <details><summary>Schouderprobleem detectie met behulp van de Kinect </summary>
 
-[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Schouderprobleem%20detectie%20met%20behulp%20van%20de%20Kinect.pdf)
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Schouderprobleem%20detectie%20met%20behulp%20van%20de%20Kinect.pdf) <br/>
+Dit artikel is van een onderzoek wat veel met ons project overeen heeft. Sinds het in het Nederlands is geschreven en in relatief makkelijk te begrijpen taal, was het voor mij een belangrijk artikel om meer begrip van de data te krijgen. 
 
 </details>
 
 <details><summary>Measurement of three dimensional shoulder movement patterns with an electromagnetic tracking device in patients with a frozen shoulder </summary>
 
-[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Measurement%20of%20three%20dimensional%20shoulder%20movement%20patterns%20with%20an%20electromagnetic%20tracking%20device%20in%20patients%20with%20a%20frozen%20shoulder.pdf)
-
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Measurement%20of%20three%20dimensional%20shoulder%20movement%20patterns%20with%20an%20electromagnetic%20tracking%20device%20in%20patients%20with%20a%20frozen%20shoulder.pdf) <br/>
+Dit artikel gaat over het vergelijken van mensen met en zonder schouderblessure. Ook hier is gebruik gemaakt van "flock of Birds". Dit artikel hebben wij mede gebruikt in de zoektocht naar alternatieve manieren om een schouderprobleem te herkennen, maar uiteindelijk bleek dit niet te passen binnen ons onderzoek. 
 </details>
 
 <details><summary>3D Analysis of Upper Limbs Motion during Rehabilitation Exercises Using the KinectTM Sensor:  Development, Laboratory Validation and Clinical Application </summary>
 
-[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Analysis%20of%20Upper%20Limbs%20Motion.pdf)
-
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Analysis%20of%20Upper%20Limbs%20Motion.pdf)<br/>
+Ook dit artikel gaat over het meten van 3D bewegingen door middel van een kinectcamera. Dit artikel leek in eerste instantie nuttig, omdat er hierdoor duidelijk gevisualiseerd kon worden wat de bewegingsrange van een testpersoon is. Deze bewegingsrange hebben wij uiteindelijk gevonden op een andere manier, dus niet zoals het in dit artikel is beschreven.
+ 
 </details>
 
 <details><summary>Classification of Walking Patterns in Parkinson’s Disease Patients Based on Inertial Sensor Data </summary>
 
-[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Classification%20of%20Walking%20Patterns%20in%20Parkinson’s%20Disease%20Patients%20Based%20on%20Inertial%20Sensor%20Data.pdf)
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Classification%20of%20Walking%20Patterns%20in%20Parkinson’s%20Disease%20Patients%20Based%20on%20Inertial%20Sensor%20Data.pdf)<br/>
+Dit artikel gaat over het herkennen en classificeren van bepaalde afwijkingen van het lopen bij patiënten met de ziekte van Parkinson. In dit artikels een algoritme gebruikt die bepaalde kenmerken herkent en classificeert. In eerste instantie leek ene soortgelijk algoritme voor ons project ook nuttig, maar uiteindelijk bleek dit onnodig ingewikkeld en was het beter om bij het OR-ensemble te blijven. 
 
 </details>
 
 <details><summary>Classification of K-Pop Dance Movements Based on Skeleton Information Obtained by a Kinect Sensor </summary>
 
-[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Classification%20of%20K-Pop%20Dance%20Movements%20Based%20on%20Skeleton%20Information%20Obtained%20by%20a%20Kinect%20Sensor.pdf)
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Classification%20of%20K-Pop%20Dance%20Movements%20Based%20on%20Skeleton%20Information%20Obtained%20by%20a%20Kinect%20Sensor.pdf) <br/>
+Dit artikel gaat over het herkennen van bepaalde dansstijlen aan de had van sensordata, opgenomen door een kinectcamera. Dit onderzoek leek in eerste opzicht erg overeen te komen met de opzet van ons onderzoek, sinds er aan de hand van sensoropnames een classificatie gemaakt moet worden. Voor het onderzoeken en oriënteren van de data hebben we uit dit artikel wel wat inspiratie kunnen halen. Echter werd het al snel wat te ingewikkeld, omdat zij gebruik gingen maken van neurale netwerken.
 
 </details>
 
 <details><summary>Clinical Examination of the Rotator Cuff </summary>
 
-[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Clinical%20Examination%20of%20the%20Rotator%20Cuff.pdf)
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Clinical%20Examination%20of%20the%20Rotator%20Cuff.pdf)<br/>
+Dit artikel gaat over de diagnosestelling van een rotatorcuff injury. Dit artikel is voor mij erg belangrijk geweest voor het schrijven van de medical justificatie. Het was voor ons erg belangrijk om features te kiezen die medisch verklaarbaar zijn. Daarom heb ik gezocht naar medische literatuur waarin staat beschreven welke stappen een arts/fysiotherapeut neemt als er een rotator cuff minjury wordt vermoed. 
 
 </details>
 </details>
