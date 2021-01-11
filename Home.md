@@ -174,6 +174,12 @@ Dit artikel gaat over het herkennen van bepaalde dansstijlen aan de had van sens
 Dit artikel gaat over de diagnosestelling van een rotatorcuff injury. Dit artikel is voor mij erg belangrijk geweest voor het schrijven van de medical justificatie. Het was voor ons erg belangrijk om features te kiezen die medisch verklaarbaar zijn. Daarom heb ik gezocht naar medische literatuur waarin staat beschreven welke stappen een arts/fysiotherapeut neemt als er een rotator cuff minjury wordt vermoed. 
 
 </details>
+
+<details><summary>Clinical Examination of the Rotator Cuff </summary>
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20lit.pdf)
+<br/>
+</details>
 </details>
 
 ### <a name="Explanation">
