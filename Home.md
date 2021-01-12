@@ -303,8 +303,24 @@ In de conclusie heb ik kort en helder beschreven wat het eindresultaat van het o
 
 Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
 
-### <a name="Feedback">
+### <a name="Feedback"></a> 
 <details><summary>Feedback</summary>
+<details><summary>Ontvangen feedback</summary>
+
+</details>
+<details><summary>Feedback aan Emma</summary>
+
+</details>
+<details><summary>Feedback aan Donna</summary>
+
+</details>
+<details><summary>Feedback aan Beau</summary>
+
+</details>
+<details><summary>Feedback aan Tim</summary>
+
+</details>
+<details><summary>Feedback aan Danny</summary>
 
 </details>
 </details>
