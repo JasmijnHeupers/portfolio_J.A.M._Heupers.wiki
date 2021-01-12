@@ -34,7 +34,7 @@ Project: OrthoEyes
   * [Own Contribution](#Contribution)
   * [Learning Objectives](#Learning)
   * [Group Project](#GroupProject)
-* [Other](#Other)
+
 
 ## <a name="DataCamp"></a> DataCamp courses
 <details><summary>DataCamp</summary>
@@ -336,8 +336,6 @@ Hieronder zal ik 1 voorbeeld in STARR uitwerken. <br/>
 <b>R</b> Het resultaat hiervan was dat ik wel netjes alle opdrachten van datacamp heb kunnen afmaken, maar we hebben de tijd helaas niet zo nuttig besteed als had gekund. Het resulteerde erin dat er in het begin wat frustraties en onenigheden waren, omdat we niet 1 doel voor ogen hadden met ons allen. Bij mij persoonlijk zorgde het er ook voor dat ik gestresst en onzeker werd doordat ik het gevoel had dat we totaal niet aan het opschieten waren met het project. <br/> 
 <b>R</b> Als ik er nu op terugdenk, vind ik dat we al veel eerder in het project specifieker te werk hadden moeten gaan wat betreft het plannen en het verdelen van de taken. Aan de andere kant was het voor mijzelf ook wel weer fijn dat ik rustig de tijd heb gehad om me te oriënteren op het project. 
 </details>
-
-## <a name="Other"></a> Other
 
 
 
