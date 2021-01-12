@@ -352,6 +352,11 @@ Hierin zijn afbeeldingen te vinden van de 360 graden feedback die we in het begi
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20danny.png)
 
 </details>
+<details><summary>Feedback aan mezelf</summary>
+
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20mezelf.png)
+
+</details>
 </details>
 
 ## <a name="Evaluation"></a> Evaluation
