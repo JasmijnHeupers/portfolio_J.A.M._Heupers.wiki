@@ -198,6 +198,11 @@ Dit artikel is het artikel wat is geschreven door Jeroen Vuurens, Tony Andrioli 
 
 ### <a name="Explanation">
 <details><summary>Explanation of Terminology </summary>
+<b> OR-ensemble:</b> Het OR-ensemble is een model wat bestaat uit allemaal losse modelletjes. In ons geval zijn dat allemaal one-sided logistiek regression modellen. Elke model beschrijft 1 bepaalde eigenschap. In ons geval beschrijft elk model 1 kenmerk waaraan een rotator cuff blessure mogelijk te herkennen is. Je zou de verschillende logistieke regressie modellen kunnen zien als allemaal artsen. Elke arts bekijkt een ander kenmerk van de blessure. Wanneer minstens 1 arts een rotator cuff injury herkent, dan zal deze persoon ook daadwerkelijk door het model gezien worden als iemand met een blessure. <br/>
+<b> Ensemble method:</b> Het OR-ensemble is een voorbeeld van een ensemble method. Bij een ensemble method worden meerdere modellen samengevoegd tot een groter model. Er worden meerdere algoritmes samengevoegd om een betere voorspelling te kunnen maken. Andere voorbeelden van Ensemble Methods zijn: AdaBoost, random Forest, Bagging.<br/>
+<b> Feature:</b> Een feature is een kenmerk op basis waarvan een model gemaakt kan worden. In ons geval is er per feature een logistieke regressie model gemaakt. Belangrijk bij het selecteren van features is dat de verschillende groepen te onderscheiden zijn en dat het verschil tussen de groepen niet een verschil in protocol is. <br/>
+<b> Flock of Birds:</b> Flock of Birds is een manier om door middel van elektromagnetische straling beweging vast te leggen. De participanten krijgen hiervoor sensoren op hun lichaam geplakt. <br/>
+<b> Interpretability:</b> Een erg belangrijk onderdeel van ons project is de verklaarbaarheid. Het model moet voor een arts doorzichtig zijn en mag dus geen black box zijn. <br/>
 </details>
 
 ## <a name="Preprocessing"></a> Data Preprocessing
