@@ -1,7 +1,7 @@
 # Persoonlijk Portfolio
 Naam: Jasmijn Heupers   
 Student nummer: 18081363  
-
+Project: OrthoEyes
 
 
 # Inhoudsopgave
@@ -308,11 +308,14 @@ Hieronder zal ik 1 voorbeeld in STARR uitwerken. <br/>
 
 ### <a name="GroupProject">
 <details><summary>Group Project</summary>
-<b>S</b> <br/> 
-<b>T</b> <br/> 
-<b>A</b> <br/> 
-<b>R</b> <br/> 
-<b>R</b> 
+De werksfeer binnen onze groep was erg goed. We konden serieus werken goed afwisselen met gezelligheid. Af en toe hadden we onze frustraties, maar iedereen voelde zich comfortabel genoeg om deze uit te spreken. <br/>
+Hieronder zal ik 1 voorbeeld in STARR uitwerken. <br/>
+<br/>
+<b>S</b> In het begin van het project verliep de samenwerking nog niet helemaal zo soepel als zou moeten. Er bestond nog wat onduidelijkheid over het doel van het project en er waren in die tijd nog niet hele specifieke taken verdeeld. <br/> 
+<b>T</b> In het begin was iedereen, dus ik zelf ook, niet met een specifieke taak bezig. Op dit moment van het project waren we nog niet dusdanig met het plannen bezig dat we de taken zo strict verdeelden. <br/> 
+<b>A</b> In het begin was ik vooral bezig met het maken van de datacamp opdrachten, literatuuronderzoek doen en een beetje de data onderzoeken door middel van jupyter notebooks. <br/> 
+<b>R</b> Het resultaat hiervan was dat ik wel netjes alle opdrachten van datacamp heb kunnen afmaken, maar we hebben de tijd helaas niet zo nuttig besteed als had gekund. Het resulteerde erin dat er in het begin wat frustraties en onenigheden waren, omdat we niet 1 doel voor ogen hadden met ons allen. Bij mij persoonlijk zorgde het er ook voor dat ik gestresst en onzeker werd doordat ik het gevoel had dat we totaal niet aan het opschieten waren met het project. <br/> 
+<b>R</b> Als ik er nu op terugdenk, vind ik dat we al veel eerder in het project specifieker te werk hadden moeten gaan wat betreft het plannen en het verdelen van de taken. Aan de andere kant was het voor mijzelf ook wel weer fijn dat ik rustig de tijd heb gehad om me te oriënteren op het project. 
 </details>
 
 ## <a name="Other"></a> Other
