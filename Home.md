@@ -180,8 +180,8 @@ Dit artikel gaat over de diagnosestelling van een rotatorcuff injury. Dit artike
 
 <details><summary>MR Image classification using adaboost for brain tumor type </summary>
 
-[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20lit.pdf)
-<br/>
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20lit.pdf)<br/>
+Dit artikel gaat over het herkennen en classificeren van hersentumoren door middel van AdaBoost. Ik vond dit een heel nuttig artikel, omdat ik op zoek was naar literatuur waarin AdaBoost werd toegepast in de medische wereld. 
 </details>
 
 <details><summary>One-sided Classification for Interpretable Predictions </summary>
