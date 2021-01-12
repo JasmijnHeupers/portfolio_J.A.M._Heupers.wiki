@@ -204,6 +204,7 @@ Dit artikel is het artikel wat is geschreven door Jeroen Vuurens, Tony Andrioli 
 <b> Feature:</b> Een feature is een kenmerk op basis waarvan een model gemaakt kan worden. In ons geval is er per feature een logistieke regressie model gemaakt. Belangrijk bij het selecteren van features is dat de verschillende groepen te onderscheiden zijn en dat het verschil tussen de groepen niet een verschil in protocol is. <br/>
 <b> Flock of Birds:</b> Flock of Birds is een manier om door middel van elektromagnetische straling beweging vast te leggen. De participanten krijgen hiervoor sensoren op hun lichaam geplakt. <br/>
 <b> Interpretability:</b> Een erg belangrijk onderdeel van ons project is de verklaarbaarheid. Het model moet voor een arts doorzichtig zijn en mag dus geen black box zijn. <br/>
+<b> Rotator cuff:</b>
 </details>
 
 ## <a name="Preprocessing"></a> Data Preprocessing
