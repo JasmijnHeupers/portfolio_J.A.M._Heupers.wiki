@@ -59,6 +59,7 @@ Het doel van het project was het verder uitbreiden van het al eerder bedachte OR
 Om in het begin een beetje op gang te komen, besloten wij een plan van aanpak te maken. 
 Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast. De hoofd- en deelvragen waren als volgt:
 
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/hoofd-en%20deelvragen.png)
 
 In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven. 
 [Klik hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Plan%20of%20Attack.pdf) voor het Plan of Attack.
