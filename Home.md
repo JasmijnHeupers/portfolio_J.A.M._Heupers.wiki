@@ -54,6 +54,7 @@ Om kosten en tijd te besparen bij een fysiotherapeut of orthopeed zou een eerste
 Het doel van het project was het verder uitbreiden van het al eerder bedachte OR-ensemble. Dit moest uitgebreid worden door nieuwe, en betere, features toe te voegen aan het OR-ensemble. 
 
 ### Plan of attack 
+Om in het begin een beetje op gang te komen, besloten wij een plan van aanpak te maken. 
 Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
 
 In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven. 
