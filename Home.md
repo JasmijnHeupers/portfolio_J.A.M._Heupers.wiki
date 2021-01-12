@@ -302,26 +302,27 @@ In de conclusie heb ik kort en helder beschreven wat het eindresultaat van het o
 </details>
 
 Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
+</details>
 
-### <a name="Feedback"></a> 
+<a name="Feedback">
 <details><summary>Feedback</summary>
 <details><summary>Ontvangen feedback</summary>
-
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/Ontvangen%20feedback.png)
 </details>
 <details><summary>Feedback aan Emma</summary>
-
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20emma.png)
 </details>
 <details><summary>Feedback aan Donna</summary>
-
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20donna.png)
 </details>
 <details><summary>Feedback aan Beau</summary>
-
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20beau.png)
 </details>
 <details><summary>Feedback aan Tim</summary>
-
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20tim.png)
 </details>
 <details><summary>Feedback aan Danny</summary>
-
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20danny.png)
 </details>
 </details>
 
