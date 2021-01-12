@@ -183,6 +183,14 @@ Dit artikel gaat over de diagnosestelling van een rotatorcuff injury. Dit artike
 [Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/AdaBoost%20lit.pdf)
 <br/>
 </details>
+
+<details><summary>One-sided Classification for Interpretable Predictions </summary>
+
+[Zie artikel](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/ortho.pdf) <br/>
+Dit artikel is het artikel wat is geschreven door Jeroen Vuurens, Tony Andrioli en Erwin de Vlugt. Hierop is ons project gebaseerd. Omdat wij hier eigenlijk aan verder werken, hebben wij veel gehad aan de [comments](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/comments%20paper.pdf) die op deze paper zijn gegeven. Ik heb de paper en de comments nauwkeurig doorgelezen en met de groep hebben we besloten deze comments mee te nemen in ons project. Zo hebben wij de volgende punten in ons project verwerkt aan de hand van de comments: <br/>
+- de hyperparameters van de ensemble methodes om goed tunen zodat deze goed vergeleken kunnen worden met het OR-ensemble; <br/>
+- de medische verklaarbaarheid van de features goed onderbouwen, we hebben ervoor gezorgd dat de gekozen features het diagnoseproces van een arts nabootsen. <br/>
+</details>
 </details>
 
 ### <a name="Explanation">
