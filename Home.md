@@ -127,6 +127,9 @@ Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking
 
 ### <a name="Introduction"> 
 <details><summary>Introduction of the subject field</summary>
+
+Rotator cuff blessures komen relatief vaak voor bij mensen boven de leeftijd van 60 en mensen die hun schouder(s) overbelasten bij hun werk of tijdens sporten. De diagnosestelling vraagt vaak het gebruik van dure en tijdrovende technieken. Door middel van machine learning algoritmes, zou een deel van de kosten en de tijd teruggeschroeft kunnen worden. Van groot belang bij het gebruik van machine learning in het medische veld, is de verklaarbaarheid van de uitkomst. Een arts zal nooit zomaar van een uitkomst uitgaan, als hij/zij niet kan achterhalen op basis van welke gegevens deze beslissing is gemaakt. 
+
 </details>
 
 ### <a name="Literature"> 
