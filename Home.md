@@ -120,7 +120,10 @@ Ik heb [deze code](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/bl
 ### <a name="Vismodel">
 <details><summary>Visualizing the outcome of a Model</summary>
 
-Ik het volgende logistic regression model gemaakt, waarin ik ter verduidelijking de data heb geplot.
+De volgende afbeelding laat de uitkomst zien van het AdaBoost model: ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/plot%20adaboost.png) <br/>
+Op de y-as is de classificatie te zien van de items en op de x-as het aantal items te zien. De roze lijn is de voorspelling van het model en de grijze punten zijn de daadwerkelijke classificaties. Het is dus te zien dat het AdaBoost model hier een goede voorspelling heeft gedaan. Slechts 1 punt is verkeerde geclassificeerd. <br/>
+<br/>
+Het AdaBoost model is opgebouwd uit verschillende kleine bomen. Om te kijken of het model wel logische beslissingen maakt heb ik de bomen laten printen. In de volgende afbeelding is 1 van de bomen te zien: ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/Adaboost%20boom.png)
 </details>
 
 ## <a name="Domain"></a> Domain Knowledge
