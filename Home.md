@@ -284,12 +284,13 @@ Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch door
 ## <a name="Evaluation"></a> Evaluation
 ### <a name="Contribution">
 <details><summary>Own Contribution</summary>
+Wat betreft mijn eigen bijdrage, vind ik dat ik aan het gehele project net zoveel heb bijgedragen als de rest van de groep. Hoewel ik in het begin heel erg merkte dat ik voor dezelfde hoeveelheid werk meer tijd nodig had dan de anderen, heb ik dit wel kunnen compenseren door later in het project meer werk te doen en werk van anderen over te nemen. Bij het testen van de andere ensemble methodes heb ik vooral veel kunnen bijdragen door de andere projectleden hierin goed te ondersteunen. 
 Hieronder zal ik 1 voorbeeld in STARR uitwerken. <br/> 
 <b>S</b> Om te testen dat het OR-ensemble de beste ensemble methode is voor onze data, was het nodig om dit te vergelijken met andere ensemble methodes. <br/> 
-<b>T</b> <br/> 
-<b>A</b> <br/> 
-<b>R</b> <br/> 
-<b>R</b> 
+<b>T</b> Het was mijn taak ook de ensemble methode AdaBoost te testen. <br/> 
+<b>A</b> Allereerst heb ik in literatuur gezocht naar geschikte ensemblemethodes. Hierbij heb ik er vooral op gelet dat de techniek acceptabel is in de medische wereld. AdaBoost bleek een geschikte methode te zijn. Ik heb vervolgens de methode geïmplementeerd op onze dataset.  <br/> 
+<b>R</b> Het heeft wel wat moeite gekost om de methode helemaal werkend te krijgen en er zaten in het begin nog wel eens wat kleine foutjes in. Uiteindelijk is het gelukt het model helemaal kloppend te krijgen en ook de bomen waaruit het model is opgebouwd waren geprint. Dit was voor ons een bevestiging dat het model werkt zoals het zou moeten werken. In eerste instantie hadden we nog niet gedacht aan het testen van het model. Ik heb toen zelf een stukje code geschreven waarmee het model getest kon worden. Andere groepsleden hebben toen deze code ook gebruikt (en deels omgeschreven) om andere ensemblemethodes mee te testen. <br/> 
+<b>R</b> Achteraf bleek de werkwijze van de verschillende ensemblemethodes best veel op elkaar te lijken. Hoewel ik wel redelijk samen heb gewerkt met Tim, die het random Forest model heeft gemaakt, denk ik dat we veel efficiënter hadden kunnen werken door meer samen te werken. Uiteindelijk hebben we aan de hand van elkaar werk onze eigen codes aangepast. Als we dit direct met ons allen hadden gedaan, had het heel wat tijd bespaard. Uiteindelijk ben ik wel heel tevreden met mijn eigen bijdrage hier. Ik had een goed overzicht van wat er moest gebeuren en ik had een goed begrip van de data en de code. 
 </details>
 
 ### <a name="Learning">
