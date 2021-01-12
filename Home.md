@@ -84,7 +84,11 @@ Het door ons gecreëerde OR-ensemble gaf goeie resultaten: vooral het onderschei
 
 <b> Patienten met een rotatorcuff injury onderscheiden van patiënten zonder rotatorcuff injury <b/><br/>
 
-![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/2:34.png)
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/2:34.png) <br/>
+
+De features waaruit het OR-ensemble bestaat zijn te zien in de volgende afbeelding: <br/>
+
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/features.png)
 
 </details>
 
