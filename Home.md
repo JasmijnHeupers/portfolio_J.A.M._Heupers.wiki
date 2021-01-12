@@ -74,7 +74,12 @@ Het door ons uitgevoerde project zou in een vervolg nog uitgebreid/aangepast kun
 
 ### <a name="Conclusions">
 <details><summary>Conclusions</summary>
-Het door ons gecreëerde OR-ensemble gaf goeie resultaten: vooral het onderscheiden van niet-patiënten was bijna perfect. Het onderscheiden van patiënten met een rotator cuff blessure van een andere schouderblessure ging minder goed. Ook bleek dat het Random Forest eigenlijk betere resultaten gaf dan ons OR-ensemble. 
+Het door ons gecreëerde OR-ensemble gaf goeie resultaten: vooral het onderscheiden van niet-patiënten was bijna perfect. Het onderscheiden van patiënten met een rotator cuff blessure van een andere schouderblessure ging minder goed. Ook bleek dat het Random Forest eigenlijk betere resultaten gaf dan ons OR-ensemble. Zie hieronder de afbeeldingen ter bevestiging. 
+<b> Patienten onderscheiden van niet-patiënten <b/>
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/1:234.png)
+
+<b> Patienten met een rotatorcuff injury onderscheiden van patiënten zonder rotatorcuff injury <b/>
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/2:34.png)
 
 </details>
 
@@ -304,25 +309,38 @@ In de conclusie heb ik kort en helder beschreven wat het eindresultaat van het o
 Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
 </details>
 
-<a name="Feedback">
+### <a name="Feedback">
 <details><summary>Feedback</summary>
+Hierin zijn afbeeldingen te vinden van de 360 graden feedback die we in het begin van het project hebben moeten invullen. 
 <details><summary>Ontvangen feedback</summary>
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/Ontvangen%20feedback.png)
+
 </details>
 <details><summary>Feedback aan Emma</summary>
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20emma.png)
+
 </details>
 <details><summary>Feedback aan Donna</summary>
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20donna.png)
+
 </details>
 <details><summary>Feedback aan Beau</summary>
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20beau.png)
+
 </details>
 <details><summary>Feedback aan Tim</summary>
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20tim.png)
+
 </details>
 <details><summary>Feedback aan Danny</summary>
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/feedback%20aan%20danny.png)
+
 </details>
 </details>
 
