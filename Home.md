@@ -64,9 +64,9 @@ In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven
 ### <a name="RPEval">
 <details><summary>Evaluation</summary>
 Het door ons uitgevoerde project zou in een vervolg nog uitgebreid/aangepast kunnen worden door de volgende punten: <br/>
- - de data dat in dit project is gebruikt is verzameld in verschillende studies, waarin niet 1 vast protocol is gevolgd. Het maken van 1 protocol en het daarna meten van nieuwe data zou ervoor zorgen dat er geen protocol wordt gemeten, maar daadwerkelijk de verschillen in armfunctie; <br/>
- - de gebruikte dataset was erg klein, dit betekent dat er weinig data was om op te trainen. Meer data kan helpen om nog betere voorspellingen te maken; <br/>
- - wij hebben gewerkt met sensordata. In het geval dat dit in de praktijk wordt toegepast zou het nuttiger zijn om echt te werken met cameraopnames, waar dus geen sensoren voor nodig zijn. Er zal dus meer onderzoek nodig zijn om het OR-ensemble zo te kunnen gebruiken dat er geen sensoren aan te pas hoeven te komen. 
+- De data dat in dit project is gebruikt is verzameld in verschillende studies, waarin niet 1 vast protocol is gevolgd. Het maken van 1 protocol en het daarna meten van nieuwe data zou ervoor zorgen dat er geen protocol wordt gemeten, maar daadwerkelijk de verschillen in armfunctie; <br/>
+- De gebruikte dataset was erg klein, dit betekent dat er weinig data was om op te trainen. Meer data kan helpen om nog betere voorspellingen te maken; <br/>
+- Wij hebben gewerkt met sensordata. In het geval dat dit in de praktijk wordt toegepast zou het nuttiger zijn om echt te werken met cameraopnames, waar dus geen sensoren voor nodig zijn. Er zal dus meer onderzoek nodig zijn om het OR-ensemble zo te kunnen gebruiken dat er geen sensoren aan te pas hoeven te komen. 
 
 </details>
 
