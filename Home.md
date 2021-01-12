@@ -30,6 +30,7 @@ Project: OrthoEyes
 * [Communication](#Communication)
   * [Presentations](#Presentations)
   * [Writing Paper](#Paper) 
+  * [Feedback](#Feedback)
 * [Evaluation](#Evaluation)
   * [Own Contribution](#Contribution)
   * [Learning Objectives](#Learning)
@@ -301,6 +302,11 @@ In de conclusie heb ik kort en helder beschreven wat het eindresultaat van het o
 </details>
 
 Daarnaast heb ik de door de andere projectleden geschreven stukken kritisch doorgelezen, en comments gezet waar nodig.
+
+### <a name="Feedback">
+<details><summary>Feedback</summary>
+
+</details>
 </details>
 
 ## <a name="Evaluation"></a> Evaluation
