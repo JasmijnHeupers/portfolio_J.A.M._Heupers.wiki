@@ -1,6 +1,7 @@
 # Persoonlijk Portfolio
-Naam: Jasmijn Heupers   
-Student nummer: 18081363  
+Naam: Jasmijn Heupers <br/> 
+Student nummer: 18081363 <br/> 
+Course: Applied Data Science <br/> 
 Project: OrthoEyes
 
 
@@ -51,12 +52,13 @@ Ik heb alle datacamp opdrachten zelf afgerond.
 ### <a name="Task">
 <details><summary>Task Definition</summary>
 
-Om kosten en tijd te besparen bij een fysiotherapeut of orthopeed zou een eerste diagnose van een rotatorcuff injury al in de wachtkamer gemaakt kunnen worden. Dit zou gedaan kunnen worden door middel van video-opnames, waarna de computer bepaald of er sprake is van een rotatorcuff injury of niet. In een eerdere uitvoering van dit project is het OR-ensemble bedacht. Dit OR-ensemble maakt op basis van sensordata een beslissing of iemand zo'n schouderblessure heeft of niet. 
+Om kosten en tijd te besparen bij een fysiotherapeut of orthopeed zou een eerste diagnose van een rotatorcuff injury al in de wachtkamer gemaakt kunnen worden. Dit zou gedaan kunnen worden door middel van video-opnames, waarna de computer bepaalt of er sprake is van een rotatorcuff injury of niet. In een eerdere uitvoering van dit project is het OR-ensemble bedacht. Dit OR-ensemble maakt op basis van sensordata een beslissing of iemand zo'n schouderblessure heeft of niet. 
 Het doel van het project was het verder uitbreiden van het al eerder bedachte OR-ensemble. Dit moest uitgebreid worden door nieuwe, en betere, features toe te voegen aan het OR-ensemble. 
 
 ### Plan of attack 
 Om in het begin een beetje op gang te komen, besloten wij een plan van aanpak te maken. 
-Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast.
+Samen met Emma en Donna heb ik de eerste versie van de hoofdvragen en de deelvragen opgesteld. Uiteindelijk zijn de hoofd-en deelvragen door de gehele groep enigszins aangepast. De hoofd- en deelvragen waren als volgt:
+
 
 In het Plan of Attack heb ik de hoofdstukken Introduction en Planning geschreven. 
 [Klik hier](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/PDF/Plan%20of%20Attack.pdf) voor het Plan of Attack.
@@ -74,11 +76,13 @@ Het door ons uitgevoerde project zou in een vervolg nog uitgebreid/aangepast kun
 
 ### <a name="Conclusions">
 <details><summary>Conclusions</summary>
-Het door ons gecreëerde OR-ensemble gaf goeie resultaten: vooral het onderscheiden van niet-patiënten was bijna perfect. Het onderscheiden van patiënten met een rotator cuff blessure van een andere schouderblessure ging minder goed. Ook bleek dat het Random Forest eigenlijk betere resultaten gaf dan ons OR-ensemble. Zie hieronder de afbeeldingen ter bevestiging. 
-<b> Patienten onderscheiden van niet-patiënten <b/>
-![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/1:234.png)
+Het door ons gecreëerde OR-ensemble gaf goeie resultaten: vooral het onderscheiden van niet-patiënten was bijna perfect. Het onderscheiden van patiënten met een rotator cuff blessure van een andere schouderblessure ging minder goed. Ook bleek dat het Random Forest eigenlijk betere resultaten gaf dan ons OR-ensemble. Zie hieronder de afbeeldingen ter bevestiging. <br/>
+<b> Patienten onderscheiden van niet-patiënten <b/><br/>
 
-<b> Patienten met een rotatorcuff injury onderscheiden van patiënten zonder rotatorcuff injury <b/>
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/1:234.png) <br/>
+
+<b> Patienten met een rotatorcuff injury onderscheiden van patiënten zonder rotatorcuff injury <b/><br/>
+
 ![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/2:34.png)
 
 </details>
@@ -210,7 +214,12 @@ Dit artikel is het artikel wat is geschreven door Jeroen Vuurens, Tony Andrioli 
 <b> Feature:</b> Een feature is een kenmerk op basis waarvan een model gemaakt kan worden. In ons geval is er per feature een logistieke regressie model gemaakt. Belangrijk bij het selecteren van features is dat de verschillende groepen te onderscheiden zijn en dat het verschil tussen de groepen niet een verschil in protocol is. <br/>
 <b> Flock of Birds:</b> Flock of Birds is een manier om door middel van elektromagnetische straling beweging vast te leggen. De participanten krijgen hiervoor sensoren op hun lichaam geplakt. <br/>
 <b> Interpretability:</b> Een erg belangrijk onderdeel van ons project is de verklaarbaarheid. Het model moet voor een arts doorzichtig zijn en mag dus geen black box zijn. <br/>
-<b> Rotator cuff:</b>
+<b> Rotator cuff:</b> de rotator cuff is een groep spieren rondom de schouder. Bij een scheur in een van deze spieren wordt er gesproken Vane en rotator cuff injury. <br/> 
+ 
+![](https://github.com/JasmijnHeupers/portfolio_J.A.M._Heupers/blob/main/Afbeeldingen/rotator%20cuff.png) <br/>
+
+In deze afbeelding is te zien uit welke spieren de rotator cuff bestaat en voor welke beweging welke spieren worden gebruikt.  
+
 </details>
 
 ## <a name="Preprocessing"></a> Data Preprocessing
